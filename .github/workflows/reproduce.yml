@@ -1,0 +1,19 @@
+name: reproduce
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Tests
+        run: uv run pytest -q
+      - name: Rebuild every table from the frozen data
+        run: uv run python -m study run
+      - name: Compare with the submitted hashes
+        run: uv run python -m study verify

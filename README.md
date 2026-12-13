@@ -70,7 +70,7 @@ uv run pytest -q                # (선택) 테스트 150개
 OK: all checked inputs and 26 output tables match the submitted hashes. Korean part not run: DataGuide prices are not in this repository (README), 32 Korean tables not checked
 ```
 
-이 출력은 **미국 결과 표 26개가 제출본과 한 글자도 다르지 않게 다시 만들어졌다**는 뜻입니다. 한국 표 32개를 검사하지 않는 이유는 4절에 있습니다.
+이 출력은 **미국 결과 표 26개가 제출본과 한 글자도 다르지 않게 다시 만들어졌다**는 뜻입니다. 한국 표 32개를 검사하지 않는 이유는 4절에 있습니다. 같은 확인(테스트 → `run` → `verify`)을 GitHub Actions가 push마다 실행합니다. [![reproduce](https://github.com/SangJun-Pyo/influencer-event-study/actions/workflows/reproduce.yml/badge.svg)](https://github.com/SangJun-Pyo/influencer-event-study/actions/workflows/reproduce.yml)
 
 결과가 생기는 곳:
 
