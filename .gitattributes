@@ -1,2 +1,3 @@
 data/** -text
 tests/fixtures/** -text
+outputs/** -text
