@@ -1,0 +1,667 @@
+{
+  "source": "Yahoo Finance via yfinance (auto_adjust=False)",
+  "start": "2025-10-01",
+  "end_inclusive": "2026-12-08",
+  "files": [
+    {
+      "symbol": "ADI",
+      "path": "ADI.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:40+00:00",
+      "sha256": "4eae13d9d6d82e725951c5f4a8336e82a612f1439bfeb091c9d2e49b89ce05a9"
+    },
+    {
+      "symbol": "AEP",
+      "path": "AEP.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:41+00:00",
+      "sha256": "52221d4f330c4227ad549e98e5509a53f6f4f39e314757ee66ba6a60e581bfe9"
+    },
+    {
+      "symbol": "ANET",
+      "path": "ANET.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:41+00:00",
+      "sha256": "c9dd583d947bd3218fe8f2f4ccb0c067b5fd890909590435d3670bc61e71e178"
+    },
+    {
+      "symbol": "APH",
+      "path": "APH.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:42+00:00",
+      "sha256": "5acdcf68d58a17475a1a5162b5915a2249eab8f57a899e6429944e788b1b568c"
+    },
+    {
+      "symbol": "APP",
+      "path": "APP.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:42+00:00",
+      "sha256": "92c497a330ca056a8d4ee552a2381831f71b62704ae704420366d2c3fc4535ed"
+    },
+    {
+      "symbol": "AVAV",
+      "path": "AVAV.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:43+00:00",
+      "sha256": "f2b3baaa0be076044e861ff6f51205738b3a61c986218d700efd0d9a484446a4"
+    },
+    {
+      "symbol": "BAC",
+      "path": "BAC.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:43+00:00",
+      "sha256": "0c8336b3701031ca18e5c691b92fc30cf64f099bec0619bbf576326fd2b36ed2"
+    },
+    {
+      "symbol": "BB",
+      "path": "BB.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:44+00:00",
+      "sha256": "845757f974dfe68e32d05a7f5f03d313ab045a68f86ec399ffa6ab1cdfb994f8"
+    },
+    {
+      "symbol": "BKNG",
+      "path": "BKNG.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:44+00:00",
+      "sha256": "2a3f01d1b044d7d3b0c740b108dbe201c947cf6f3743afd68c66e6494f9ba105"
+    },
+    {
+      "symbol": "BLSH",
+      "path": "BLSH.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:44+00:00",
+      "sha256": "13ede217ac46f8978ba0f91b9bb589e1e69a45c406ce0d8071e633cf1368f361"
+    },
+    {
+      "symbol": "CAT",
+      "path": "CAT.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:45+00:00",
+      "sha256": "00543b4fca1f4b688a12f4ad96aee728a91b3dc59bd86d1bdf213bcfa03942f2"
+    },
+    {
+      "symbol": "CDNS",
+      "path": "CDNS.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:45+00:00",
+      "sha256": "90338c13efef96859d9040696877b7a124d7d44f16066c5638e7be960fafe09c"
+    },
+    {
+      "symbol": "CDW",
+      "path": "CDW.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:46+00:00",
+      "sha256": "dc7c1e735bf789008df17bb6d799e62b4c298b704a55d983eb40bd73df8274d7"
+    },
+    {
+      "symbol": "CNC",
+      "path": "CNC.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:46+00:00",
+      "sha256": "9aff98006119a4d946f13fffe424c02fa69647af4fab27c3f3a92c78c505adf6"
+    },
+    {
+      "symbol": "COHU",
+      "path": "COHU.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:47+00:00",
+      "sha256": "899aa5c5cf3d13c39453e080745efb1ee6cf5e2987e83ccd6d643e19a14e232c"
+    },
+    {
+      "symbol": "DIOD",
+      "path": "DIOD.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:47+00:00",
+      "sha256": "34706c024a3976e8da739599030c84f776471bd8d3f655225fa9a96398bff9dd"
+    },
+    {
+      "symbol": "DOCN",
+      "path": "DOCN.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:48+00:00",
+      "sha256": "8d507c30e58461beac433c64cf86c5d6dbc639c2f5ef58f95cb45414011cce4f"
+    },
+    {
+      "symbol": "ERIC",
+      "path": "ERIC.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:48+00:00",
+      "sha256": "12c2b477311de995f1f995949c982b85deca785a00f3e3f223b33845923b0cff"
+    },
+    {
+      "symbol": "EROC",
+      "path": "EROC.csv",
+      "rows": 126,
+      "first": "2026-06-10",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:48+00:00",
+      "sha256": "d28fb318c52abb25eb72bab02e507d186e0f5ccce5a63a323fd791037c5c5c9d"
+    },
+    {
+      "symbol": "EXPE",
+      "path": "EXPE.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:49+00:00",
+      "sha256": "d388aa51ae1ea9de5a548ee3889e4c134b9799c3c3ec20677b4f89c7859410d4"
+    },
+    {
+      "symbol": "FFIV",
+      "path": "FFIV.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:49+00:00",
+      "sha256": "3dde38736b8985bc62a1208418f805823389da7deb6941213df4a32d16ee1f7d"
+    },
+    {
+      "symbol": "FIG",
+      "path": "FIG.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:50+00:00",
+      "sha256": "14ae5c029328333bd865f52368398ad9308482218bff071d5a9413a202830c6b"
+    },
+    {
+      "symbol": "FIX",
+      "path": "FIX.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:50+00:00",
+      "sha256": "d38b8dd6cd38b48792a51cbbdb7629302acb623e2ca1fb6eeb28b77c672521d8"
+    },
+    {
+      "symbol": "FORR",
+      "path": "FORR.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:51+00:00",
+      "sha256": "922f3477dac388fd0ca6672d04d609803b46018fae1d60356292354b21a482ff"
+    },
+    {
+      "symbol": "FSLR",
+      "path": "FSLR.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:51+00:00",
+      "sha256": "05b77dce171025ef8e888be4ad644dfb257fc213b8d89ea70fb328ee4581171b"
+    },
+    {
+      "symbol": "GOOG",
+      "path": "GOOG.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:52+00:00",
+      "sha256": "ba9d1f360573e6c448041c4e7df9a8d4e877dd87247d6aa270d2b79dd6c885ca"
+    },
+    {
+      "symbol": "GS",
+      "path": "GS.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:52+00:00",
+      "sha256": "971079346fe659506c6a94856d692bfaddd3a5c38634100bac00686288003df1"
+    },
+    {
+      "symbol": "HCA",
+      "path": "HCA.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:53+00:00",
+      "sha256": "23c926a10a2beec3688707f3566d9c69d085a757caba8d9860e46080204dc108"
+    },
+    {
+      "symbol": "HLIT",
+      "path": "HLIT.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:53+00:00",
+      "sha256": "7e162e33c0f2383f9b3b25b15b38ec263ec67ff165c306043b2a6f216202b8f4"
+    },
+    {
+      "symbol": "IBKR",
+      "path": "IBKR.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:54+00:00",
+      "sha256": "92a0e708ca7ccb01f618e66e3b07cc53a55ac9ee4a5b90cf35040e1054c62666"
+    },
+    {
+      "symbol": "INIO",
+      "path": "INIO.csv",
+      "rows": 128,
+      "first": "2026-06-08",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:54+00:00",
+      "sha256": "202a09a33628f785d4bee154ece134cbb31dd876f65138a936baa904734770c5"
+    },
+    {
+      "symbol": "IT",
+      "path": "IT.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:55+00:00",
+      "sha256": "6f207ac6aa98db6b415d3606a55472940fc904093562e77ffdd7ff0712483ad2"
+    },
+    {
+      "symbol": "JEF",
+      "path": "JEF.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:55+00:00",
+      "sha256": "4a070ec21f7825130acb94751459de5f5cca73fc5badc4390c0287439757cbf4"
+    },
+    {
+      "symbol": "JPM",
+      "path": "JPM.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:56+00:00",
+      "sha256": "f00fca3e5d675cfa062ee412b500bb962900565c06fe81b599d60ab86e5a67d8"
+    },
+    {
+      "symbol": "KEYS",
+      "path": "KEYS.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:56+00:00",
+      "sha256": "7e0ba3e764afdc1d9a1d774b86a982ca95c392a7a5bc6c470aaa2bfdfc737e20"
+    },
+    {
+      "symbol": "KLAC",
+      "path": "KLAC.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:57+00:00",
+      "sha256": "f2ddfe145e0dea42792e993de548e8ac55246b1407ba8c58c30e7db047f97e29"
+    },
+    {
+      "symbol": "LRCX",
+      "path": "LRCX.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:57+00:00",
+      "sha256": "e71602a119b63756889922cabb281e74f1d2b04c4e35734ae053727f20897b6b"
+    },
+    {
+      "symbol": "MITK",
+      "path": "MITK.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:57+00:00",
+      "sha256": "8d56d142fa83d89f46f9c28c0e65e75f89e507ff3dc3629e33394f4a39d0e114"
+    },
+    {
+      "symbol": "MOH",
+      "path": "MOH.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:58+00:00",
+      "sha256": "fea5d53c27c5151b65065a0d9642c71923289db507be580fe0f7c9c917d6fe1f"
+    },
+    {
+      "symbol": "MPWR",
+      "path": "MPWR.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:58+00:00",
+      "sha256": "4b1547b304e6583b6dc6ffd53d8d376cb3bfc054ac5e96c1b6cdb65009fb342d"
+    },
+    {
+      "symbol": "MS",
+      "path": "MS.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:59+00:00",
+      "sha256": "c0f180b4220e0097b1ddd9f52c30ce220a6353d807f9738d07b60910507b7394"
+    },
+    {
+      "symbol": "NVEC",
+      "path": "NVEC.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:45:59+00:00",
+      "sha256": "27a40dbaf5ac40c486d587f4045918367cc99e0010f12652f4c817d16a93c1be"
+    },
+    {
+      "symbol": "NVTS",
+      "path": "NVTS.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:00+00:00",
+      "sha256": "8619e5481c0d99b3e3dc3f67db07797f468ec56d41e986c3530c222ad3401fa6"
+    },
+    {
+      "symbol": "NXPI",
+      "path": "NXPI.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:00+00:00",
+      "sha256": "331a25514dcbb5b32918a1e7462f2ef2b41969c04316742cddabc352f0fe4c9e"
+    },
+    {
+      "symbol": "OSCR",
+      "path": "OSCR.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:01+00:00",
+      "sha256": "d0060873d47f28dedbf8313504937d27a1da89d14b04ff5c9ab63f1d53100a15"
+    },
+    {
+      "symbol": "OSPN",
+      "path": "OSPN.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:01+00:00",
+      "sha256": "2f86ee83f851c6d5e9bf5558f82a6513525799f460649b4aa5ccce24038ae01c"
+    },
+    {
+      "symbol": "PENG",
+      "path": "PENG.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:02+00:00",
+      "sha256": "63bc48723bac3fc504e1b915d7d33966e42397e6de2a1e82262ee4d878366a89"
+    },
+    {
+      "symbol": "PLUG",
+      "path": "PLUG.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:02+00:00",
+      "sha256": "2020a69ef190d14737287c0bbea67becfe5b8b98a01a03aedeaa3a328dde7837"
+    },
+    {
+      "symbol": "PWR",
+      "path": "PWR.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:02+00:00",
+      "sha256": "9e138aa43e80dc309b7a754fef905de98429d470c467f6481f24cc1283145353"
+    },
+    {
+      "symbol": "RBLX",
+      "path": "RBLX.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:03+00:00",
+      "sha256": "ef5110800bf65e46b33a6e2be02a37d191bbdeb6e2d8f004107618855079611d"
+    },
+    {
+      "symbol": "RIVN",
+      "path": "RIVN.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:03+00:00",
+      "sha256": "c278a4bce39a6705bbdb1ae7a266d08530b744254a5cc2a464db49ef12bea64b"
+    },
+    {
+      "symbol": "RSKD",
+      "path": "RSKD.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:04+00:00",
+      "sha256": "b72df38361bb506cee1d230b50831c590a51fa0d703445b13e2dfe0431234385"
+    },
+    {
+      "symbol": "RUM",
+      "path": "RUM.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:04+00:00",
+      "sha256": "534b4dc81d90955429d228bbb1b3cb1ca2702a99a4317d90243ebe03a0447b5e"
+    },
+    {
+      "symbol": "RUN",
+      "path": "RUN.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:04+00:00",
+      "sha256": "746e18b9de972a5074ea29126a7d6185c3925726c06cb961c3d18c9761a8e9c1"
+    },
+    {
+      "symbol": "SECZ",
+      "path": "SECZ.csv",
+      "rows": 111,
+      "first": "2026-07-02",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:05+00:00",
+      "sha256": "e328cf8cc0b82b0c9782a0eced87988808c5f0163f745db625b20fccaed0e109"
+    },
+    {
+      "symbol": "SF",
+      "path": "SF.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:05+00:00",
+      "sha256": "daec6d621798758575b71b70fc8c684f5d029cd9b9a6f0e658f1516e5bf6c980"
+    },
+    {
+      "symbol": "SKM",
+      "path": "SKM.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:06+00:00",
+      "sha256": "178415233c8810452db6620689f86f1cf0a1c7eda8d8129bf51ec1f207e949ba"
+    },
+    {
+      "symbol": "SNPS",
+      "path": "SNPS.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:06+00:00",
+      "sha256": "97dbc2f2f783e975e5c86fc68cc4aaeb01a99e6eb5d033a5c07c12488deec9d3"
+    },
+    {
+      "symbol": "SOFI",
+      "path": "SOFI.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:07+00:00",
+      "sha256": "6b47ee3ee3408e8cec6b2ec810b48e190264cb157712c37eb6056c10e840eb99"
+    },
+    {
+      "symbol": "SONY",
+      "path": "SONY.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:07+00:00",
+      "sha256": "fb9232f185e0c7b00ada6b5b7148131fba66fa9655acfce41e568e07ca5d55f2"
+    },
+    {
+      "symbol": "STX",
+      "path": "STX.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:08+00:00",
+      "sha256": "321f759676467dc08953079e0a251813f996936f193c9241c414ca8c4dc2c520"
+    },
+    {
+      "symbol": "SVAQ",
+      "path": "SVAQ.csv",
+      "rows": 207,
+      "first": "2026-02-12",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:08+00:00",
+      "sha256": "284eaa5916c629fa73cc6d47db1bc51351f03567ff66bf7127c2bfb8fe3488a1"
+    },
+    {
+      "symbol": "TEL",
+      "path": "TEL.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:09+00:00",
+      "sha256": "214f4e03f5950a2eafb0a7d67135489eff71e59c5508cfec8ee28136318f7c58"
+    },
+    {
+      "symbol": "TTD",
+      "path": "TTD.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:09+00:00",
+      "sha256": "51d43c6045e7ec79bfd5d8e50ae512ff5dbf16a48b4b6dac2d342b6c4f90f9eb"
+    },
+    {
+      "symbol": "TTMI",
+      "path": "TTMI.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:09+00:00",
+      "sha256": "a3e98b1609d3d07c6f1f1aa30237e8a35907b27a14f8ad832e1d47f0d2f99685"
+    },
+    {
+      "symbol": "TTWO",
+      "path": "TTWO.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:10+00:00",
+      "sha256": "7c15c8fa39ca15392050cbe169d9c64287eb4097c53682e608a46e9aae4fa072"
+    },
+    {
+      "symbol": "U",
+      "path": "U.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:10+00:00",
+      "sha256": "19f22a6721614c8f397ebfddd3d4a22b36a57d2e7143e083caf3f159ab15ab6c"
+    },
+    {
+      "symbol": "V",
+      "path": "V.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:11+00:00",
+      "sha256": "2d39d812465cc65fc59b4d14582109412dd07a8901c44f70cdd20b4c26175408"
+    },
+    {
+      "symbol": "VZ",
+      "path": "VZ.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:11+00:00",
+      "sha256": "fbbaf7025873a353cf42949d2e6b0776f51473f8643250e3b4d9650ad66ec4b5"
+    },
+    {
+      "symbol": "WDAY",
+      "path": "WDAY.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:11+00:00",
+      "sha256": "7c355c9db6ddbb5540ad6f6534302cbb3798ca5b60a62510b2d25ac510818ec8"
+    },
+    {
+      "symbol": "WDC",
+      "path": "WDC.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:12+00:00",
+      "sha256": "80ef6d311a56dce331982b7b3dbbf5218790174ee1773eff288c7df4f0c7906b"
+    },
+    {
+      "symbol": "YOU",
+      "path": "YOU.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:12+00:00",
+      "sha256": "a1d7b8ec197fb248edb88ae95dd4c6790e9a6a0e9d8d6a2e0bb2ea711e85d503"
+    },
+    {
+      "symbol": "ZM",
+      "path": "ZM.csv",
+      "rows": 299,
+      "first": "2025-10-01",
+      "last": "2026-12-08",
+      "fetched_at_utc": "2026-12-10T02:46:13+00:00",
+      "sha256": "645d9474d631924191762da3f3de8b16ef82e2fc84660223763b8c3a9545689e"
+    }
+  ],
+  "failed": {
+    "GCI": "no data"
+  }
+}

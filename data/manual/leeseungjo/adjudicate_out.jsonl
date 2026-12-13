@@ -1,0 +1,756 @@
+{"row_key": "-ABOYEdND-s#2", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 먼저 오른 한미반도체 100% 때리라고 시청자에게 매도 권유, 후발주로 이동"}
+{"row_key": "-ABOYEdND-s#10", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 원전 후발주로 한전KPS·신세계I&C 권유"}
+{"row_key": "-ABOYEdND-s#12", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 9천원대 매수·1.2만원대 매도 후 재매수 파도타기(박스 매매)"}
+{"row_key": "-ABOYEdND-s#13", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 한미반도체 팔고 이동할 소부장 후발주로 칩스앤미디어 제시"}
+{"row_key": "-LanvCVTyw4#1", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 33·32만원 불가침선 지키면 상승 유지, 깨면 위험한 조건부 의견"}
+{"row_key": "-LanvCVTyw4#7", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 마이크론 천불 지키면 상승, 깨면 리스크 관리하라는 조건부 의견"}
+{"row_key": "-NiPwqR4w4s#1", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "R-sell", "note": "[R-sell] '미코 다 팔아요', '이제 100% 매도해요' 시청자에게 전량 매도 권유"}
+{"row_key": "-NiPwqR4w4s#5", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 추격 매수는 짱돌, 9천원대 오면 다시 산다는 조건부 의견"}
+{"row_key": "-NiPwqR4w4s#6", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 2.5만원 도달, '이제 100% 매도해요' 시청자에게 전량 매도 권유"}
+{"row_key": "-NiPwqR4w4s#8", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 대한제강과 같은 묶음, 목표가 오면 치고받으며 보유(일부 매도)"}
+{"row_key": "-NiPwqR4w4s#9", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 팔아서 넥스틸·휴스틸로 이동 권유"}
+{"row_key": "-NiPwqR4w4s#11", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 호남 클러스터 관련주 추격 매수하면 짱돌 맞는다(사지 마라)"}
+{"row_key": "-NiPwqR4w4s#13", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "codebook", "note": "[codebook] 금년은 계속 누른다 하나 차바이오텍 사서 내년까지 보유하라는 취지"}
+{"row_key": "-NiPwqR4w4s#14", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 팔아서 넥스틸·휴스틸로 이동 권유"}
+{"row_key": "-NiPwqR4w4s#16", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 대한제강과 같은 묶음, 목표가 오면 치고받으며 보유(일부 매도)"}
+{"row_key": "-NiPwqR4w4s#17", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 금호건설 팔고 만원대 오면 다시 산다는 조건부 의견, 표기 오인식"}
+{"row_key": "-NiPwqR4w4s#18", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 팔아서 비츠로테크 등 미국 관련 종목으로 이동"}
+{"row_key": "12NpQoI_IhE#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-speaker", "note": "[R-speaker] 반말 화자(진행자)가 BD 상장 시 글로비스 크게 날아간다, 사주 출연자도 매수"}
+{"row_key": "12NpQoI_IhE#6", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 feat.에만 등장, 발췌 없음"}
+{"row_key": "12NpQoI_IhE#7", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "R-speaker", "note": "[R-speaker] 진행자 '지분 갖고 오기 전까지 이 종목은 주가 누른다', 매수 의견은 사주 출연자"}
+{"row_key": "12NpQoI_IhE#9", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 설명 해시태그에만 등장"}
+{"row_key": "1AKmG8xuI6A#3", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 반대매매 급락주 매수 후 20일선 오면 매도, 추세 아님(박스 매매)"}
+{"row_key": "1AKmG8xuI6A#5", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 반대매매 급락주 매수 후 20일선 오면 매도, 추세 아님(박스 매매)"}
+{"row_key": "1AKmG8xuI6A#6", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 급락 시 세력주로 매수, 20일선 오면 매도(박스 매매), 자막 오인식"}
+{"row_key": "1AKmG8xuI6A#7", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 급락 시 세력주로 매수, 20일선 오면 매도(박스 매매), 자막 오인식"}
+{"row_key": "1AKmG8xuI6A#8", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 엔비디아 150불 오면 때려 버린다, 매도 범위 불명"}
+{"row_key": "1StWHwsK2dg#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 실적 전 대반등 노림, 레버리지 반씩 때렸다 샀다(일부 매도) 보유"}
+{"row_key": "1StWHwsK2dg#6", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 에코프로 신주 상장까지 2차전지 안 된다, 내려놓으라"}
+{"row_key": "1StWHwsK2dg#7", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 삼성SDI·포스코퓨처엠·포스코홀딩스 할 것 없이 다 부러진다, 내려놓으라"}
+{"row_key": "1StWHwsK2dg#8", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 삼성SDI·포스코퓨처엠·포스코홀딩스 할 것 없이 다 부러진다, 내려놓으라"}
+{"row_key": "1StWHwsK2dg#11", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 삼성SDI·포스코퓨처엠·포스코홀딩스 할 것 없이 다 부러진다, 내려놓으라"}
+{"row_key": "1prJjfOsHJ4#1", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 28·29·30만원 3등분 매도로 단기 무포 만들고 다른 종목 이동(전량 청산)"}
+{"row_key": "1prJjfOsHJ4#3", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 더 가더라도 200~210만원에 다 챙겨 단기 무포(전량 청산)"}
+{"row_key": "1prJjfOsHJ4#4", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 로봇·삼성 밸류체인 다음으로 HL만도·SL 매수 전략 제시"}
+{"row_key": "1prJjfOsHJ4#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 제목 feat., 로봇주로 같이 따라서 갈 것이라 전망(자막 오인식)"}
+{"row_key": "1prJjfOsHJ4#6", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 제목 feat., 아진엑스텍 등 로봇주 따라서 갈 것이라 전망"}
+{"row_key": "1prJjfOsHJ4#8", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 뉴로메카 등 로봇주 같이 따라서 갈 것이라 전망"}
+{"row_key": "1prJjfOsHJ4#10", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] HL만도와 함께 SL 자동차 부품 매수 전략 제시"}
+{"row_key": "1prJjfOsHJ4#11", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 'SPG 얘가' 말끊김뿐, 의견 불명"}
+{"row_key": "2jCN0R7I718#3", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "R-title", "note": "[R-title] 제목 '대형주 다 팔아라' feat. SK하이닉스, 발췌 없음"}
+{"row_key": "2jCN0R7I718#4", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "R-title", "note": "[R-title] 제목 '대형주 다 팔아라' feat. 삼성전자, 발췌 없음"}
+{"row_key": "2jCN0R7I718#7", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 2차전지 옆에도 안 간다, 많이 오른 삼성SDI 안 한다"}
+{"row_key": "2jCN0R7I718#8", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 많이 오른 삼성전기 안 한다, 2차전지 옆에도 안 간다"}
+{"row_key": "2jCN0R7I718#10", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 현대제철도 수소 밸류체인으로 기다리고 있다"}
+{"row_key": "2jCN0R7I718#11", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 범한퓨얼셀 팔고 수소 종목으로 이동 권유"}
+{"row_key": "2jCN0R7I718#12", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 범한퓨얼셀 팔고 수소 종목으로 이동 권유"}
+{"row_key": "2jCN0R7I718#13", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 범한퓨얼셀 팔고 수소 종목으로 이동 권유"}
+{"row_key": "2jCN0R7I718#17", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 엔솔 상단 주고 32만원만 하겠다, 2차전지 3일 회피, 매도 범위 불명"}
+{"row_key": "2jCN0R7I718#18", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 3일간 스페이스X 관련 루미르로 대응"}
+{"row_key": "2jCN0R7I718#20", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 3일간 스페이스X 관련 켄코아로 대응"}
+{"row_key": "2jCN0R7I718#21", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "R-sell", "note": "[R-sell] '범한퓨얼셀 다 팔아 갖고' 수소 다른 종목으로 이동, 시청자에게 매도 권유"}
+{"row_key": "3tR4BveCeHs#3", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-title", "note": "[R-title] 자막 없음, 제목 '반격·대역전 시나리오'는 사주 시나리오형"}
+{"row_key": "4KxF6HfYfrk#2", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 진행자 '한화에어로스페이스도 안 할 생각, 너무 비싸', 한국항공우주 선호"}
+{"row_key": "4KxF6HfYfrk#3", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 feat.에만 등장, 발췌 없음"}
+{"row_key": "4KxF6HfYfrk#4", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 feat.에만 등장, 발췌 없음"}
+{"row_key": "4KxF6HfYfrk#6", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "R-speaker", "note": "[R-speaker] 상승 전망은 사주 출연자, 진행자는 '이노스페이스는 안 할 생각'"}
+{"row_key": "4cs6ktD_iis#3", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 50% 매도 다음 날 '오늘 다 때려요'로 시청자에게 전량 매도 권유"}
+{"row_key": "4cs6ktD_iis#6", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-list", "note": "[R-list] 조류독감 테마 예로 이글벳과 함께 나열, 급등 시 매도 언급뿐"}
+{"row_key": "4cs6ktD_iis#8", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-list", "note": "[R-list] PRS 계약 관련 종목으로 한화오션 등과 함께 나열"}
+{"row_key": "4cs6ktD_iis#9", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] AP위성 매도 자금을 루미르로 옮기라고 콕 집어 권유"}
+{"row_key": "4cs6ktD_iis#10", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] AP위성 매도 자금을 켄코아로 옮기라고 콕 집어 권유"}
+{"row_key": "4cs6ktD_iis#11", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-list", "note": "[R-list] 조류독감 테마 예로 하림과 함께 나열, 급등 시 매도 언급뿐"}
+{"row_key": "5F0eRMFtgSg#2", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] ADR 100% 매도 후 60~65불 재매수 주문, 고점 매도·저점 매수"}
+{"row_key": "5F0eRMFtgSg#3", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-title", "note": "[R-title] 제목 feat 나열에만 등장"}
+{"row_key": "5F0eRMFtgSg#4", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-list", "note": "[R-list] 웨스팅하우스 관련주·상폐 세력주 맥락에서 나열만"}
+{"row_key": "5F0eRMFtgSg#7", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-list", "note": "[R-list] 공기업 나열 속 언급, 의견은 한국전력에 집중"}
+{"row_key": "5F0eRMFtgSg#16", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 한전기술 다 팔고 한전KPS로 이동하라고 권유"}
+{"row_key": "80fXip12Hr0#3", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 재건기금 강관주로 같이 담으라 권유, 제목 타겟 종목"}
+{"row_key": "80fXip12Hr0#5", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 14만 원 전량 매도 후 15만 상단·10만 하단 박스 매매"}
+{"row_key": "80fXip12Hr0#8", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 33~35천 원 매도·25~27천 원 매수 박스 매매"}
+{"row_key": "80fXip12Hr0#10", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 재건기금 강관주로 같이 담으라고 권유"}
+{"row_key": "85Kqc87ExKM#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 13만~13.5만에 50~70% 매도, 100%는 매도 아니라며 일부 보유"}
+{"row_key": "85Kqc87ExKM#9", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 매도 자금 이동 대상 바닥 종목으로 이름 집어 제시"}
+{"row_key": "85Kqc87ExKM#12", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 매도 자금 이동 대상 바닥 종목으로 이름 집어 제시"}
+{"row_key": "85Kqc87ExKM#14", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 하락 후 바닥형 종목으로 이동해 상승 기다린다"}
+{"row_key": "85Kqc87ExKM#16", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 반토막 콘덴서로 가자, 10만~12만 원 본다"}
+{"row_key": "85Kqc87ExKM#17", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 매도 자금 이동 대상 바닥 종목으로 이름 집어 제시"}
+{"row_key": "85Kqc87ExKM#18", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 데드 잡고 2만~2.2만 원에서 매도하라, 매도 범위 불명"}
+{"row_key": "8DEz-DPiOCc#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 최근 찍어 드린 종목으로 한화솔루션과 함께 제시"}
+{"row_key": "8DEz-DPiOCc#6", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 수소·우주항공 방향 기대하며 찍어 드린 종목"}
+{"row_key": "8DEz-DPiOCc#7", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 11만 원대 매수·17만~18만 원 매도 반복, 박스 매매"}
+{"row_key": "8DEz-DPiOCc#14", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] K물류 안보 큰 그림, 5만 원 돌파가 시작이라는 장기 전략"}
+{"row_key": "8kzmCKrFB34#1", "resolved": true, "role": "quote_other", "stance": "positive", "speaker": "guest", "rule": "R-speaker", "note": "[R-speaker] 사주 출연자가 리포트 근거로 반도체 덮어 두라, 진행자 짧게 맞장구"}
+{"row_key": "8kzmCKrFB34#4", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-title", "note": "[R-title] 제목·설명 나열에만 등장"}
+{"row_key": "8kzmCKrFB34#5", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-title", "note": "[R-title] 제목·설명 나열에만 등장"}
+{"row_key": "8kzmCKrFB34#6", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 진행자 도입부: 반토막 후 1년 보면 크게 오를 것"}
+{"row_key": "9GNG6uM3dBw#2", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 건설주 저점이나 SOC 풀려야만 오른다는 조건부"}
+{"row_key": "9GNG6uM3dBw#5", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 30만 원 돌파해야 랠리, 내년 상반기 이후라는 조건부"}
+{"row_key": "9GNG6uM3dBw#6", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 38~40만 원 차익매물, 50만 돌파는 내년 상반기 후"}
+{"row_key": "9YyEqM8ypXU#3", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-title", "note": "[R-title] 제목 feat 나열에만 등장"}
+{"row_key": "9YyEqM8ypXU#4", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-title", "note": "[R-title] 제목·설명 나열에만 등장"}
+{"row_key": "9h4wwBnSdfE#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 260~270만 지정가 일부 매도, 235만 깨면 절반만 매도·나머지 보유"}
+{"row_key": "9h4wwBnSdfE#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 34~35만 지정가 매도, 31만 깨면 절반 매도·나머지 보유"}
+{"row_key": "9h4wwBnSdfE#3", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 50% 챙긴 뒤 나머지도 오늘 또는 15~16만에 다 팔라고 권유"}
+{"row_key": "9h4wwBnSdfE#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 흔들려도 가만히 있겠다(보유)"}
+{"row_key": "9h4wwBnSdfE#8", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 100% 매도 후 5만~5.5만 원 재매수 계획, 고점 매도·저점 매수"}
+{"row_key": "AqIWoNRI8kA#3", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] SOFC 수소 다음 타자로 콕 집어 제시"}
+{"row_key": "AqIWoNRI8kA#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 다음 타자로 배팅, 20%라도 나오나 보겠다"}
+{"row_key": "AqIWoNRI8kA#6", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 전고체에서 삼성SDI 쪽은 안 한다(회피)"}
+{"row_key": "AqIWoNRI8kA#7", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 한 게임 끝났다, 눌림목이어도 안 한다"}
+{"row_key": "AqIWoNRI8kA#8", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 종전 선언 수혜로 오늘 매수각 보겠다"}
+{"row_key": "AqIWoNRI8kA#12", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 전고체 쪽 다음 타자로 제시"}
+{"row_key": "AqIWoNRI8kA#15", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 매수각 보고 21,000~22,000원 목표 매도, 10~15% 상승 기대"}
+{"row_key": "AqIWoNRI8kA#16", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 올랐다 빠져 눌림목 매수는 된다"}
+{"row_key": "AqIWoNRI8kA#17", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] '범피어' 눌림목 매수 가능, 범한퓨얼셀 오인식 추정"}
+{"row_key": "AqIWoNRI8kA#18", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 전고체에서 이쪽은 안 한다(회피)"}
+{"row_key": "AqIWoNRI8kA#19", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] '필틱스' 이제 안 한다(회피), 필옵틱스 오인식"}
+{"row_key": "AqIWoNRI8kA#20", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 한중엔시에스 이제 안 한다(회피)"}
+{"row_key": "AqIWoNRI8kA#21", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-recap", "note": "[R-recap] 과거 850불 추천 회고, 트럼프 카드 지표로 1000불 가는지 관찰"}
+{"row_key": "AqIWoNRI8kA#22", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "codebook", "note": "[codebook] 트럼프 카드 지표로 9~10달러 가는지 관찰, SK하이닉스 ADR과 동일"}
+{"row_key": "AuugWGk1yuo#2", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-sector", "note": "[R-sector] 재건 섹터 3년 주도 설명 중 상수도 예로 언급, 종목 방향 따로 없음"}
+{"row_key": "AuugWGk1yuo#3", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sell] 50%만 파도타기 매도, 나머지는 종전까지 추세 보유"}
+{"row_key": "AuugWGk1yuo#5", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] 중국 공연 불허 전망, 18~20만 원 100% 매도 권유"}
+{"row_key": "AuugWGk1yuo#6", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 엔터 매도 후 카지노 파라다이스로 매수 전략 이동"}
+{"row_key": "AuugWGk1yuo#7", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] 세력이 털어먹는 게임, 팔아서 전진건설로봇으로 이동 권유"}
+{"row_key": "AuugWGk1yuo#8", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 9천~1만 원 매수, 1.5~1.7만 원 매도 박스 매매 제시"}
+{"row_key": "AuugWGk1yuo#11", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[codebook] 지니언스 관련 세력으로 이름만 언급, 의견 없음"}
+{"row_key": "AuugWGk1yuo#13", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] 지니언스와 마찬가지라며 팔아서 이동 권유"}
+{"row_key": "AuugWGk1yuo#15", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 재건주 대장으로 지목, 3년 주도 섹터 대장"}
+{"row_key": "AuugWGk1yuo#16", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 9천 원대 매수, 1.3만 원 매도 박스 매매 제시"}
+{"row_key": "AuugWGk1yuo#17", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] 중국 공연 불허 전망으로 엔터주 매도 권유"}
+{"row_key": "AuugWGk1yuo#18", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] 중국 공연 불허 전망으로 엔터주 매도 권유"}
+{"row_key": "AuugWGk1yuo#19", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 엔터 매도 후 카지노 롯데관광개발로 매수 이동"}
+{"row_key": "AuugWGk1yuo#20", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] SY 수익금을 SY스틸텍으로 이동하라고 권함"}
+{"row_key": "AuugWGk1yuo#21", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 5~6천 원 매수, 8~9천 원 매도 박스 매매 제시"}
+{"row_key": "BJ0RSZOYO2o#1", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 제목 feat 나열, 자막 없음"}
+{"row_key": "BJ0RSZOYO2o#2", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 제목 feat 나열, 자막 없음"}
+{"row_key": "BJ0RSZOYO2o#3", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 제목 feat 나열, 자막 없음"}
+{"row_key": "BJ0RSZOYO2o#4", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 제목 feat 나열, 자막 없음"}
+{"row_key": "BJ0RSZOYO2o#5", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 제목 feat 나열, 자막 없음"}
+{"row_key": "BJ0RSZOYO2o#6", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 제목 feat 나열, 자막 없음"}
+{"row_key": "BJ0RSZOYO2o#7", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 설명 태그에만 등장, 자막 없음"}
+{"row_key": "BhV1GCGXoGI#6", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[codebook] 현대모비스는 더 끔찍, 7월 저점도 깬다고 전망"}
+{"row_key": "BhV1GCGXoGI#8", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 그나마 양반, 21~22만 원 일주일 만에 갈 자리"}
+{"row_key": "BhV1GCGXoGI#17", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-weak] 세력주, 다시 해 먹나 보라, 내년도 작품이라며 주목 권유"}
+{"row_key": "BhV1GCGXoGI#18", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-recap", "note": "[R-recap] 지난번 1.2만 원대 매도 지시를 돌아볼 뿐, 현재 의견 없음"}
+{"row_key": "BhV1GCGXoGI#19", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "codebook", "note": "[codebook] 반토막 적중 회고, 타이밍은 금년 아닌 내년이라 함"}
+{"row_key": "BpgtKoyIznc#3", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 미래에셋생명 팔고 미래에셋증권으로 갈아탔다고 밝힘"}
+{"row_key": "BpgtKoyIznc#6", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] 머리채 잡고 올려놓고 때리는 고점 종목, 다 때리고 나오라"}
+{"row_key": "BpgtKoyIznc#9", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[codebook] 제주반도체 설명 중 이름만 나옴(자막 불명확)"}
+{"row_key": "BpgtKoyIznc#11", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] 고점 오면 다 때리고 나오라, 내년 토막 경고"}
+{"row_key": "BpgtKoyIznc#12", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] 고점 오면 다 때리고 나오라, 내년 토막 경고"}
+{"row_key": "BpgtKoyIznc#13", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] 고점 종목, 올려놓고 때리는 것들이라 경고"}
+{"row_key": "BvI4TpOXci8#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sell] 2.3만 원에서 50~70% 분할 매도, 100% 넘으면 전량"}
+{"row_key": "BvI4TpOXci8#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 상승 탄력 적은 뉴로메카로 키맞추기 순환매 이동"}
+{"row_key": "BvI4TpOXci8#3", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 61.8% 돌파, 오늘 로보스타 때린다, 매도 범위 불명"}
+{"row_key": "BvI4TpOXci8#4", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 엔젤 팔아 에브리봇으로, 아직 안 올랐다"}
+{"row_key": "BvI4TpOXci8#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sell] 45만~55만 원 구간에서 때린다, 그때까지 보유"}
+{"row_key": "BvI4TpOXci8#8", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 앞자리 6자 바뀔 때까지 보유(잡니다)"}
+{"row_key": "BvI4TpOXci8#9", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-recap", "note": "[R-recap] 지난번 로보티즈 팔고 엔젤로 가라 했다는 회고뿐"}
+{"row_key": "BvI4TpOXci8#10", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-recap", "note": "[R-recap] 지난번 레인보우 팔고 엔젤로 가라 했다는 회고뿐"}
+{"row_key": "CWB_4yxwZaQ#2", "resolved": true, "role": "comparison", "stance": "neutral", "speaker": "n/a", "rule": "R-sector", "note": "[R-sector] 삼성전자 탄력이 SK하이닉스보다 못하다는 비교"}
+{"row_key": "CWB_4yxwZaQ#4", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[R-sell] 3.8만 원대 매도, 3.1만 원대 재매수 박스 매매"}
+{"row_key": "CWB_4yxwZaQ#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "codebook", "note": "[codebook] 상한가, 23.5만 원 손절선 잡고 30만 원 보는지 보유"}
+{"row_key": "CWB_4yxwZaQ#6", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[R-sell] 9만 원대 50% 매도, 10만 원만 와도 감지덕지, 기대 낮음"}
+{"row_key": "CWB_4yxwZaQ#7", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[R-sell] 1.4~1.5만 원 오면 무조건 때려라, 매도 범위 불명"}
+{"row_key": "CWB_4yxwZaQ#11", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 120일선 1만 원 오면 절반 매도, 일부 매도"}
+{"row_key": "CWB_4yxwZaQ#13", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 바이오에서 한미사이언스와 함께 집중"}
+{"row_key": "CWB_4yxwZaQ#14", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[R-sell] 1.6~1.7만 원 무조건 때려라, 매도 범위 불명"}
+{"row_key": "CWB_4yxwZaQ#15", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 오히려 더 낫다, 1.4만 손절 잡고 1.6~1.8만 목표 매도"}
+{"row_key": "CWB_4yxwZaQ#16", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[R-sell] 진행자 100% 매도 완료(전량 청산)"}
+{"row_key": "CbuM3CXVzAM#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-weak] 로봇 규제 대응으로 '우리는 티로보틱스'라고 콕 집음"}
+{"row_key": "CbuM3CXVzAM#8", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 풍산홀딩스 권유, 대미 투자 밸류체인 수혜 맥락"}
+{"row_key": "CbuM3CXVzAM#9", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 징글징글, 2.5만 원 반등 시 때린다, 매도 범위 불명"}
+{"row_key": "CbuM3CXVzAM#15", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 악재 때 170·165·155만 원 분할 매수 계획"}
+{"row_key": "CbuM3CXVzAM#16", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 한전기술 판 돈으로 한전KPS로 이동"}
+{"row_key": "CbuM3CXVzAM#17", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 110만 원대 매수 단가에 들어갔다고 밝힘"}
+{"row_key": "CbuM3CXVzAM#18", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[R-sell] 진행자 한전기술 100% 매도(전량 청산)"}
+{"row_key": "CbuM3CXVzAM#19", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 한전기술 판 돈으로 서울가스로 이동"}
+{"row_key": "CbuM3CXVzAM#20", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 하단 원전주 비츠로테크로 옮겼다고 밝힘"}
+{"row_key": "CquKpVFdE9c#5", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[R-sell] 130만 원에 전량 매도하고 삼화콘덴서로 이동"}
+{"row_key": "CquKpVFdE9c#8", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 바닥 매수자는 매도, 물린 분은 가만 있으라는 조건부 결론"}
+{"row_key": "CquKpVFdE9c#9", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sell] 4만 원대 돌파하면 때린다, 그때까지 보유"}
+{"row_key": "CquKpVFdE9c#10", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[codebook] 발언 잘림, 의견 방향 불명"}
+{"row_key": "CquKpVFdE9c#11", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-list", "note": "[R-list] 태양광·재생에너지 정책 테마 종목으로 나열"}
+{"row_key": "CquKpVFdE9c#12", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 주봉상 3,500~4,000원 가능, 바닥 따블 게임"}
+{"row_key": "CquKpVFdE9c#13", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sell] 오늘 절반 매도, 11만 원 가면 100%, 일부 매도"}
+{"row_key": "D5GuEJ5tNR4#1", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-list", "note": "[R-list] 키맞추기로 올라올 테마 종목 여럿 나열 중 하나"}
+{"row_key": "D5GuEJ5tNR4#2", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-list", "note": "[R-list] 키맞추기로 올라올 테마 종목 여럿 나열 중 하나"}
+{"row_key": "D5GuEJ5tNR4#4", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 이미 두 배, 비나텍 팔고 하나기술·한중NCS로 가라고 권함"}
+{"row_key": "D5GuEJ5tNR4#5", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-list", "note": "[R-list] 키맞추기로 올라올 테마 종목 여럿 나열 중 하나"}
+{"row_key": "D5GuEJ5tNR4#7", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[R-sell] 어제 삼성전기 판 것 이동, 진행자 매도 완료"}
+{"row_key": "D5GuEJ5tNR4#8", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-list", "note": "[R-list] 대장주 팔고 후발주 가는 전략 예시로 이름 나열"}
+{"row_key": "D5GuEJ5tNR4#9", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-list", "note": "[R-list] 대장주 팔고 후발주 가는 전략 예시로 이름 나열"}
+{"row_key": "D5GuEJ5tNR4#12", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-list", "note": "[R-list] 대장주 팔고 후발주 가는 전략 예시로 이름 나열"}
+{"row_key": "D5GuEJ5tNR4#13", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-list", "note": "[R-list] 대장주 팔고 후발주 가는 전략 예시로 이름 나열"}
+{"row_key": "DUdLEwQnt2U#4", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 제목 feat 나열, 발췌 없음"}
+{"row_key": "DUdLEwQnt2U#5", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 제목 feat 나열, 발췌 없음"}
+{"row_key": "DUdLEwQnt2U#6", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 제목 feat 나열, 발췌 없음"}
+{"row_key": "DcvslR3DIAM#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sell] 23~24만 원에 20%씩 분할 매도, 24~25만 원 가야 한다는 상승 의견"}
+{"row_key": "DcvslR3DIAM#3", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 제목 feat 나열만, 발췌 없음"}
+{"row_key": "DcvslR3DIAM#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 오늘 세력주로 치고 나갈 종목으로 제시"}
+{"row_key": "DcvslR3DIAM#6", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 설명 해시태그만, 발췌 없음"}
+{"row_key": "DcvslR3DIAM#7", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 설명 해시태그만, 발췌 없음"}
+{"row_key": "DcvslR3DIAM#8", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 설명 해시태그만, 발췌 없음"}
+{"row_key": "DcvslR3DIAM#9", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 제목 feat 나열만, 발췌 없음"}
+{"row_key": "DcvslR3DIAM#10", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 제목 feat 나열만, 발췌 없음"}
+{"row_key": "Dxx_5Ci7y4c#7", "resolved": true, "role": "quote_other", "stance": "positive", "speaker": "guest", "rule": "keep", "note": "[codebook] 외부 사주 상담가(돈기부여 김정은 대표)의 젠슨 황 사주 풀이"}
+{"row_key": "EF2mYDLsUcI#1", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[R-sell] 273~274만 원 매도 후 255만 원 재매수, 박스 매매"}
+{"row_key": "EF2mYDLsUcI#2", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[codebook] 7월부터 연기금 리밸런싱 매물 나온다, 오늘 때려서 먹겠다"}
+{"row_key": "EF2mYDLsUcI#3", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sell] 하락폭 반 회복 기대, 16만 원 오면 반 매도(일부)"}
+{"row_key": "EF2mYDLsUcI#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sell] 55~60만 원에서 반 매도, 상승 전제의 단계 매도"}
+{"row_key": "EF2mYDLsUcI#7", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] '전기 전자 찍어 드렸다' 진행자 추천 종목"}
+{"row_key": "EF2mYDLsUcI#9", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sell] 6만~6.5만 원 비율 매도, 그때까지 보유"}
+{"row_key": "EF2mYDLsUcI#10", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 하락폭의 반, 6/18 고점까지 회복 기대 종목"}
+{"row_key": "EF2mYDLsUcI#11", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 에코프로비엠 반 팔아 옮길 종목으로 제시"}
+{"row_key": "EF2mYDLsUcI#15", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 빈집털이 된 수소주로 이동 권유"}
+{"row_key": "EF2mYDLsUcI#16", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 상한가 후 반 또는 전량 매도 결정 예정, 매도 범위 불명"}
+{"row_key": "EF2mYDLsUcI#17", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 12만 원부터 신규 매수 좋다, 보유자는 반만 매도(일부)"}
+{"row_key": "EF2mYDLsUcI#18", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sell] 원픽, 17~18만 원에서 20%씩 분할 매도"}
+{"row_key": "EF2mYDLsUcI#19", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 12만 원 지정가 매도만 제시, 매도 범위 불명"}
+{"row_key": "EF2mYDLsUcI#20", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 수주 기대로 찍어 준 종목"}
+{"row_key": "EF2mYDLsUcI#21", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 빈집 종목으로 노려서 대응"}
+{"row_key": "EGnedExXINg#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sell] 오늘 매수, 195~200만 원 반 매도 후 200만 원 위 전량, 상승 전제"}
+{"row_key": "EGnedExXINg#4", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 피지컬AI 핵심, 뉴로메카와 함께 세팅"}
+{"row_key": "EGnedExXINg#9", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 하이닉스 단타 수익금 이동 대상으로 제시"}
+{"row_key": "EGnedExXINg#15", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] '대광통신' 1년 동안 옆에도 가지 않는다"}
+{"row_key": "EGnedExXINg#16", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] 1년 옆에도 안 간다, 피에스케이/홀딩스 코드 미확인"}
+{"row_key": "EGnedExXINg#17", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] '파두 무벡스' 1년 동안 옆에도 가지 않는다"}
+{"row_key": "EGnedExXINg#18", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] '미래 벤처' 1년 동안 옆에도 가지 않는다"}
+{"row_key": "EGnedExXINg#19", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 하이닉스 단타 수익금 이동 대상으로 제시"}
+{"row_key": "EGnedExXINg#20", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 하이닉스 단타 수익금 이동 대상으로 제시"}
+{"row_key": "EH-A5PXRTcY#1", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 1.2만 원 돌파하면 무조건 때려요, 매도 범위 불명"}
+{"row_key": "EH-A5PXRTcY#2", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 6천 원 손절선 보유, 120일선에서 무조건 때려요, 매도 범위 불명"}
+{"row_key": "EH-A5PXRTcY#3", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 루닛·뷰노 다음 타자로 집중"}
+{"row_key": "EH-A5PXRTcY#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 차바이오텍도 1.2만 원까지 바로 보내나 보자"}
+{"row_key": "EH-A5PXRTcY#7", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] 직전 고점 못 갈 것, 24만 원만 와도 매도"}
+{"row_key": "EH-A5PXRTcY#8", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sector] 삼화콘덴서 보느니 서진시스템이 낫다"}
+{"row_key": "EH-A5PXRTcY#10", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 포스코홀딩스만 느긋하게 작업, 35만 돌파 시 모멘텀"}
+{"row_key": "EH-A5PXRTcY#16", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sector] 상단 온 종목, 안 한다, 필옵틱스가 낫다(피하라)"}
+{"row_key": "EH-A5PXRTcY#18", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 약 배달 다음 타자로 집중"}
+{"row_key": "EH-A5PXRTcY#20", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sector] 조선주보다 갖고 있는 게 낫다"}
+{"row_key": "EH-A5PXRTcY#23", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sector] LG이노텍 가느니 필옵틱스가 낫다"}
+{"row_key": "EH-A5PXRTcY#24", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sector] 조선주보다 갖고 있는 게 낫다"}
+{"row_key": "EH-A5PXRTcY#25", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] 이제 엑스게이트 안 해요, 회피"}
+{"row_key": "EH-A5PXRTcY#26", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sector] 조선주보다 갖고 있는 게 낫다"}
+{"row_key": "EH-A5PXRTcY#29", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 2만 원까지 머니게임 볼 다음 타자"}
+{"row_key": "EH-A5PXRTcY#30", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 다음 타자, 1만~1.2만 원 머니게임"}
+{"row_key": "EH-A5PXRTcY#31", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sector] 조선주보다 갖고 있는 게 낫다"}
+{"row_key": "EH-A5PXRTcY#32", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[codebook] OCI와 비슷, 주도주로 볼 수 없다"}
+{"row_key": "EH-A5PXRTcY#33", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] 콘덴서 100% 매도, 지금 왜 보나"}
+{"row_key": "EH-A5PXRTcY#34", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sector] 삼화콘덴서 보느니 한중엔시에스"}
+{"row_key": "EH-A5PXRTcY#35", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 소부장 다음 타자로 제시"}
+{"row_key": "GB63HEMiX04#1", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[codebook] 호재 매도·눌림 매수 일반 전략, 이 종목 방향 불분명"}
+{"row_key": "GB63HEMiX04#4", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 떨어지는 종목 중 매수 위치로 제시"}
+{"row_key": "GB63HEMiX04#5", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[R-sell] 오르면 매도, 1만 원대 재매수 반복 매매(박스)"}
+{"row_key": "GB63HEMiX04#6", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 제목·설명 나열만, 발췌 없음"}
+{"row_key": "GB63HEMiX04#7", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[codebook] '서진 시스템이나 범한…때리라' 문장 불분명, 방향 판단 보류"}
+{"row_key": "GB63HEMiX04#8", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 매수 위치 종목으로 제시"}
+{"row_key": "GB63HEMiX04#10", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[codebook] 지금 가격은 안 사, 3.5~3.7만 원이면 매력(조건부)"}
+{"row_key": "GB63HEMiX04#11", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 100% 매도, 오늘 빠진다, 1.75~1.85만 원 재매수(박스)"}
+{"row_key": "GB63HEMiX04#12", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 관심 없을 때 사는 종목으로 제시"}
+{"row_key": "GB63HEMiX04#13", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 팔았던 한전기술 다시 매수 위치"}
+{"row_key": "GB63HEMiX04#14", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 오늘 아침 때리라, 눈에 보이면 때려라(시청자에게 매도 권유)"}
+{"row_key": "GBI-gt650nU#11", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] '서울반도지' 옆에도 가지 마시기 바랍니다"}
+{"row_key": "GZoGgVRVRfk#1", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-title", "note": "[R-title] 제목 'ADR 100% 매수!?' 물음표형, 자막 없음"}
+{"row_key": "GZoGgVRVRfk#2", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 제목·설명 나열만, 자막 없음"}
+{"row_key": "GZoGgVRVRfk#3", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 제목·설명 나열만, 자막 없음"}
+{"row_key": "GZoGgVRVRfk#4", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-title", "note": "[R-title] 제목 '삼바 전량매도?' 물음표형, 자막 없음"}
+{"row_key": "GZoGgVRVRfk#5", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 설명 태그만, 자막 없음"}
+{"row_key": "GdIrkYOQ6PQ#2", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 1.4만~1.5만 원이면 또 때려 버릴 것, 매도 범위 불명"}
+{"row_key": "GdIrkYOQ6PQ#3", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[codebook] 아직 안 함, 60만 저항·45~50만 원 매수가 조건부"}
+{"row_key": "GdIrkYOQ6PQ#4", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] 판 종목, 11~12만 원만 와도 매도하겠다"}
+{"row_key": "GdIrkYOQ6PQ#11", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[R-sell] 8,800원 손절, 1만~1.2만 원 매도, 분위기 나쁨"}
+{"row_key": "GdIrkYOQ6PQ#13", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 로봇 ETF 편입주로 찍어 준 종목"}
+{"row_key": "GdIrkYOQ6PQ#16", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[codebook] 아직 안 함, 45~47만 원 매수가 조건부"}
+{"row_key": "HEVEKfYQurQ#1", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] 루닛 100% 때려, 게임 끝, 이제 안 한다"}
+{"row_key": "HEVEKfYQurQ#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "codebook", "note": "[codebook] 위치 좋다, 거래량 들어올 때 들어가겠다(매수 의향만)"}
+{"row_key": "HEVEKfYQurQ#3", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 급등일엔 안 사고 빠지는 날 매수 권유"}
+{"row_key": "HEVEKfYQurQ#4", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-sector", "note": "[R-sector] 큐렉소보다 '동운아나텍이 나아요'"}
+{"row_key": "HEVEKfYQurQ#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-sector", "note": "[R-sector] 큐렉소보다 '고영이 낫고'"}
+{"row_key": "HEVEKfYQurQ#9", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 2027년 주도주로 설정"}
+{"row_key": "HEVEKfYQurQ#10", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 어제 때리라 했고 덜 오른 종목으로 이동(매도 권유)"}
+{"row_key": "HEVEKfYQurQ#11", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 2027년 주도주로 설정"}
+{"row_key": "HEVEKfYQurQ#12", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 덜 오른 피지컬 AI 종목으로 이동 대상"}
+{"row_key": "HEVEKfYQurQ#13", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[R-sell] 650 아래 매수, 750·850 매도 박스 전략"}
+{"row_key": "HMH0Wko39Nk#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 24~25만 원에서 50%만 매도, 나머지 보유(일부 매도)"}
+{"row_key": "HMH0Wko39Nk#4", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 50~55만 원 매도하되 '100%는 아니고 50~70%' 현금화, 일부 매도"}
+{"row_key": "HMH0Wko39Nk#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 우량주는 삼성중공업으로 간다, 27.8만 원 목표"}
+{"row_key": "HMH0Wko39Nk#6", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] '대한항공은 안 합니다' 회피 의견"}
+{"row_key": "HMH0Wko39Nk#8", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 빈집주로 보유, 6,500~7,000원 오면 매도 목표"}
+{"row_key": "HMH0Wko39Nk#9", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] '한국항공우주도 안 해요' 회피 의견"}
+{"row_key": "HMH0Wko39Nk#11", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 로봇주 50~55만 원 매도, 전체 현금화는 50~70%로 일부 매도"}
+{"row_key": "HMH0Wko39Nk#12", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 급등 나오면 때린다, 매도 범위 불명"}
+{"row_key": "HMH0Wko39Nk#14", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 1,500원 빈집주, 2,500~3,000원 매도 목표"}
+{"row_key": "HMH0Wko39Nk#15", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 로봇주 50~55만 원 매도, 전체 현금화는 50~70%로 일부 매도"}
+{"row_key": "HMH0Wko39Nk#16", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[keep] 진행자 '얘도 다 때립니다' 전량 매도"}
+{"row_key": "HMH0Wko39Nk#18", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 4,200원 보유, 6,000~7,000원 매도 목표"}
+{"row_key": "HMH0Wko39Nk#19", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 'KCTC 그냥 빈집만 가요' 4,000원 매수 제시, 코드 미확인"}
+{"row_key": "Hych_v9Zw80#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 180~185만 원 20~60% 분할 매도, 150만 원 재매수(일부 매도)"}
+{"row_key": "Hych_v9Zw80#3", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 18·19·20만 원 매도 주문, 매도 범위 불명"}
+{"row_key": "Hych_v9Zw80#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 이번 주 재건 쪽 종목으로 찍어 줌, 게릴라 매매 대상"}
+{"row_key": "Hych_v9Zw80#6", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 이번 주 재건 쪽 종목으로 찍어 줌, 게릴라 매매 대상"}
+{"row_key": "Hych_v9Zw80#7", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 이번 주 재건 쪽 종목으로 찍어 줌, 게릴라 매매 대상"}
+{"row_key": "Hych_v9Zw80#11", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 이번 주 재건 쪽 종목으로 찍어 줌, 게릴라 매매 대상"}
+{"row_key": "Hych_v9Zw80#12", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 이번 주 2차전지 쪽 종목으로 찍어 줌, 게릴라 매매 대상"}
+{"row_key": "Hych_v9Zw80#13", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 조정 후 2만 원에서 매도 나온다는 묘사, 방향 불명"}
+{"row_key": "Hych_v9Zw80#14", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[keep] 'HPSP는 다 팔아드렸죠' 전량 매도"}
+{"row_key": "Hych_v9Zw80#15", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[keep] 140만·150만 원 오면 다 판다, 전량 청산 계획"}
+{"row_key": "Hych_v9Zw80#16", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 이번 주 재건 쪽 종목으로 찍어 줌, 게릴라 매매 대상"}
+{"row_key": "Hych_v9Zw80#17", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 25만 원대 오지 않으면 안 산다, 조건부"}
+{"row_key": "Hych_v9Zw80#19", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 400불 넘을 때까지 가만히 보유하라"}
+{"row_key": "IPeArIH1b2M#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 13~14만 원 목표, 한전기술과 비슷한 사이클로 대응"}
+{"row_key": "IPeArIH1b2M#4", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 원전주 반등 대상, 55,000원 목표"}
+{"row_key": "IPeArIH1b2M#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-title", "note": "[R-title] 제목 '30% 폭등할 원전 주도주 TOP5'에 포함, 발췌 없음"}
+{"row_key": "IPeArIH1b2M#8", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 3.9~4만 원대에서 100% 다 매도, 진행자 전량 청산"}
+{"row_key": "IPeArIH1b2M#16", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 한미사이언스 팔아 한미약품으로, 45~47만 원 목표"}
+{"row_key": "IPeArIH1b2M#17", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-recap", "note": "[R-recap] 어제 광통신으로 찍어 줬다는 회고만, 지금 의견 없음"}
+{"row_key": "IPeArIH1b2M#18", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 신규 매수 바이오, 주인 있는 종목, 8~9만 원 회복 기대"}
+{"row_key": "IPeArIH1b2M#19", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 원전주 반등 대상, 7~8만 원 목표"}
+{"row_key": "IPeArIH1b2M#20", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 80만 원까지는 버티라고 권함"}
+{"row_key": "IPeArIH1b2M#21", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 4만 원까지 목표 제시"}
+{"row_key": "IPeArIH1b2M#22", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-recap", "note": "[R-recap] 어제 광통신으로 찍어 줬다는 회고만, 지금 의견 없음"}
+{"row_key": "JHscp6yJhSo#1", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 시나리오형('대폭락??') 나열, 발췌 없음"}
+{"row_key": "JHscp6yJhSo#2", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 시나리오형('대폭락??') 나열, 발췌 없음"}
+{"row_key": "JHscp6yJhSo#3", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목·설명 나열, 발췌 없음"}
+{"row_key": "JHscp6yJhSo#5", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 시나리오형('대폭락??') 나열, 발췌 없음"}
+{"row_key": "JHscp6yJhSo#6", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 시나리오형('대폭락??') 나열, 발췌 없음"}
+{"row_key": "JHscp6yJhSo#7", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 시나리오형('대폭락??') 나열, 발췌 없음"}
+{"row_key": "JUjkNjxuprk#3", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 하지마 명단, S-Oil 17만→15만 급락·유가 하락 시 20% 급락 경고"}
+{"row_key": "JUjkNjxuprk#7", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[keep] 역발상 매수분 '다 때려졌습니다' 전량 매도"}
+{"row_key": "JUjkNjxuprk#9", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "codebook", "note": "[codebook] 주가 안 움직임·폴더폰 잡담, 주가 방향 의견 불명"}
+{"row_key": "JUjkNjxuprk#10", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 역발상 전략, 하단 들어오면 매수"}
+{"row_key": "JUjkNjxuprk#12", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 역발상으로 바닥에서 사 갖고 가라고 권유"}
+{"row_key": "JUjkNjxuprk#15", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] ADR 전량 매도 후 170불 오면 재매수, 조건부"}
+{"row_key": "JUjkNjxuprk#16", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 설명 해시태그만, 발췌 없음"}
+{"row_key": "JUjkNjxuprk#17", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 설명 해시태그만, 발췌 없음"}
+{"row_key": "JUjkNjxuprk#18", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 역발상 원픽, 서울가스 바닥에서 사 갖고 가라"}
+{"row_key": "JUjkNjxuprk#19", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-title", "note": "[R-title] 제목 feat 나열만, 원픽이 어느 종목인지 발췌로 확인 안 됨"}
+{"row_key": "JUjkNjxuprk#20", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 원전은 한전KPS로 권유"}
+{"row_key": "JUjkNjxuprk#21", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 데이터센터 연결고리 종목으로 권유"}
+{"row_key": "JUjkNjxuprk#22", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 50% 오른 하지마 명단, 매도"}
+{"row_key": "KzBTO7H8xew#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 중심 종목 연말까지 보유, 28만 원 꼭 가야 할 자리"}
+{"row_key": "KzBTO7H8xew#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 자금 유입 기대, 195~200만 원 돌파 기대"}
+{"row_key": "KzBTO7H8xew#3", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 50~70%만 매도 후 이동, 일부 보유(일부 매도)"}
+{"row_key": "KzBTO7H8xew#4", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 3만 원 초입 재매수, 이제 4만 원 돌파해야"}
+{"row_key": "KzBTO7H8xew#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 이번 주 35만 원까지 15% 올라야 한다고 전망"}
+{"row_key": "KzBTO7H8xew#6", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 금리 동결 배팅으로 이번 주 바이오 매수, 삼바 시작"}
+{"row_key": "KzBTO7H8xew#7", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 금리 동결 배팅 바이오 매수 대상"}
+{"row_key": "KzBTO7H8xew#9", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 네이버 매도 자금을 하이스틸 등 바닥주로 이동"}
+{"row_key": "KzBTO7H8xew#10", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 네이버 매도 자금 이동처 '삼성 중', 자막 불완전"}
+{"row_key": "KzBTO7H8xew#11", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 금리 동결 배팅 바이오 매수 대상('대용제학')"}
+{"row_key": "KzBTO7H8xew#12", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] AI 연속성 지켜보나 금리 인상 시 박살 경고, 조건부"}
+{"row_key": "KzBTO7H8xew#13", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] '오늘 같은 날 한미약품 같은 거 사는 거예요'"}
+{"row_key": "LMQAI7GdGAs#6", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 제목 '재건주 탑픽 SY스틸텍' 명시, 물음표는 상승폭 수사"}
+{"row_key": "LZTsGsFgAeE#1", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "unclear", "rule": "R-speaker", "note": "[R-speaker] 화자 불분명(사주 출연자와 대화), 보유는 유지·추가 매수 안 함"}
+{"row_key": "LefX_06CBIc#1", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 시장 급락 때만 산다, 그 가격 전엔 금년 안 함, 조건부"}
+{"row_key": "LefX_06CBIc#2", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 25~27만 원 오지 않는 한 금년 내내 안 한다, 조건부"}
+{"row_key": "LefX_06CBIc#3", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 feat 나열, 발췌 없어 방향 불명"}
+{"row_key": "LefX_06CBIc#4", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 feat 나열, 발췌 없어 방향 불명"}
+{"row_key": "LefX_06CBIc#5", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 feat 나열, 발췌 없어 방향 불명"}
+{"row_key": "LefX_06CBIc#7", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 50% 매도, 재건 기금 형성 시 주도주·중심으로 잡음"}
+{"row_key": "LefX_06CBIc#8", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[keep] 찍어 드린 화신 100% 매도 완료"}
+{"row_key": "LefX_06CBIc#11", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 넥스틸 다음 타자로 하이스틸 이동 제시"}
+{"row_key": "LefX_06CBIc#12", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[keep] HL만도 100% 매도했다고 밝힘"}
+{"row_key": "LefX_06CBIc#15", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 북극항로 K물류로 순환매 이동 대상"}
+{"row_key": "LefX_06CBIc#19", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 오늘 50% 매도, 19~20만 원이면 다 팔고 바이오로 이동"}
+{"row_key": "LefX_06CBIc#22", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 현대제철과 함께 가격 매력 제일 있다"}
+{"row_key": "LefX_06CBIc#23", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 매력 있다, 2만 원까지 보인다"}
+{"row_key": "LefX_06CBIc#25", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 북극항로 K물류로 순환매 이동 대상"}
+{"row_key": "LefX_06CBIc#26", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 빈집 KCTC로 이동 제시, 코드 미확인"}
+{"row_key": "MTMLlQqI6cU#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 28~30만 원에 50%만 매도, 50%는 보유"}
+{"row_key": "MTMLlQqI6cU#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 210~220에 50%만 매도, 50%는 보유"}
+{"row_key": "MTMLlQqI6cU#6", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-sector", "note": "[R-sector] 금융주 전체가 떨어진다는 업종 전망, 종목 따로 의견 없음"}
+{"row_key": "MTMLlQqI6cU#9", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-sector", "note": "[R-sector] 금융주 전체가 떨어진다는 업종 전망, 종목 따로 의견 없음"}
+{"row_key": "NKkZqingYUY#2", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 6월 중순까지 다 빠져나오라 한 ETF 종목, 토막 경고, 4.5만 재매수는 조건부"}
+{"row_key": "NKkZqingYUY#4", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 레인보우·주성엔지니어링 토막 난다고 했다는 진행자 발언"}
+{"row_key": "NKkZqingYUY#8", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 빠져나오라 한 코스닥 ETF 구성 종목으로 파두 지목"}
+{"row_key": "NKkZqingYUY#10", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 원익IPS 포함 ETF 구성 종목 빠져나오라, 토막 경고"}
+{"row_key": "PU6q_sJYaDw#3", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 나열, 발췌의 'HM 물류'는 다음 타자 후보 나열 수준"}
+{"row_key": "PU6q_sJYaDw#4", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 나열만, 발췌 없음"}
+{"row_key": "PU6q_sJYaDw#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 미국 밸류체인 중 두산밥캣(자막 '두산밖에') 살래요"}
+{"row_key": "PU6q_sJYaDw#6", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 제목 'HPSP 익절 후', 매도 범위 불명"}
+{"row_key": "PU6q_sJYaDw#12", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 보합권 순환 후보, 매수해도 좋다고 봄"}
+{"row_key": "PU6q_sJYaDw#13", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 넥스틸 1.7만~2만 원 갈 수 있다며 다음 타자로 지목"}
+{"row_key": "PU6q_sJYaDw#14", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] '두산테스나는 어떨까요' 질문만, 방향 없음"}
+{"row_key": "PU6q_sJYaDw#16", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 세력주 본느 같은 건 안 한다고 회피"}
+{"row_key": "PU6q_sJYaDw#18", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 모아서 14.5만 원에 매도 계획, 상승 기대"}
+{"row_key": "PU6q_sJYaDw#21", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] LG CNS 눌림목 위치로 매수 관점"}
+{"row_key": "PU6q_sJYaDw#23", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 삼성중공업 보합권 순환 후보로 매수 좋다고 봄"}
+{"row_key": "QRniETD-pKQ#6", "resolved": true, "role": "quote_other", "stance": "positive", "speaker": "guest", "rule": "R-staff", "note": "[R-staff] 사주 코너 출연자가 회장 사주로 보아 이 위치면 산다고 함(외부인)"}
+{"row_key": "QRniETD-pKQ#8", "resolved": true, "role": "quote_other", "stance": "positive", "speaker": "guest", "rule": "R-staff", "note": "[R-staff] 사주 코너 출연자가 회장 사주로 보아 이 위치면 산다고 함(외부인)"}
+{"row_key": "RAMX8Uzj0Wg#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 삼성전자 실적 앞 '오늘은 사는 날' 분할 매수, 진행자 발언"}
+{"row_key": "SFblhzGMw4w#4", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 출연자 질문에 진행자가 삼성에피스홀딩스 엄청 커질 것 같다고 답"}
+{"row_key": "SFblhzGMw4w#5", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 진행자 답 속 차바이오텍 짧은 언급, 자막 불명확해 방향 불명"}
+{"row_key": "SFblhzGMw4w#7", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 건설 섹터 대화만, 현대건설 개별 의견 없음"}
+{"row_key": "SFblhzGMw4w#8", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 설명 해시태그만, 발췌 없음"}
+{"row_key": "SFblhzGMw4w#9", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 설명 해시태그만, 발췌 없음"}
+{"row_key": "Qrxq4i9CDJs#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 진행자가 유상증자 받아 보유 공개, 출연자도 보유 권유"}
+{"row_key": "Qrxq4i9CDJs#5", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 진행자가 차트 보고 '한 5년 걸리겠다', 출연자도 볼 필요 없다"}
+{"row_key": "S8vOCEhwsR8#1", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 하이닉스 밸류체인 한 게임 끝, 급락할 때만 산다(조건부)"}
+{"row_key": "S8vOCEhwsR8#2", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 급락할 때만 산다, 삼성 밸류체인으로 가겠다(조건부)"}
+{"row_key": "S8vOCEhwsR8#3", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 차익 실현 나와 하고 싶지 않다, HPSP 팔아 퀄리타스로"}
+{"row_key": "S8vOCEhwsR8#8", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] HPSP·삼성전기 차익 실현 나서 이 방면은 하고 싶지 않다"}
+{"row_key": "S8vOCEhwsR8#18", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 삼성 밸류체인 AD테크, 나라면 이쪽으로 가겠다"}
+{"row_key": "SlcWDwGdoM4#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 못 올라간 네이버·다날에 집중해 드린다"}
+{"row_key": "SlcWDwGdoM4#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 호르무즈 반사이익, 가스공사로 이동해 집중"}
+{"row_key": "SlcWDwGdoM4#3", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 반사이익 이동 대상, 그룹 ETF보다 덜 오른 종목"}
+{"row_key": "SlcWDwGdoM4#4", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 틈새 전략으로 서울옥션으로 이동"}
+{"row_key": "SlcWDwGdoM4#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 못 올라간 다날(자막 단날)에 집중"}
+{"row_key": "SlcWDwGdoM4#6", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[keep] 헥토파이낸셜 다 팔았다, 전량 청산"}
+{"row_key": "SlcWDwGdoM4#7", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 175만·180만 원에 다 때리고 못 간 종목으로 이동, 전량 매도 계획"}
+{"row_key": "SlcWDwGdoM4#8", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 27.5만~28.5만 원에 다 때리고 이동, 전량 매도 계획"}
+{"row_key": "SlcWDwGdoM4#9", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 150만·160만 원에 다 때리고 이동, 전량 매도 계획"}
+{"row_key": "SlcWDwGdoM4#11", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 24만~25만 원에 70% 매도, 30%는 29만~30만 원까지 보유"}
+{"row_key": "SlcWDwGdoM4#12", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 그룹 ETF보다 덜 간 포스코홀딩스로 이동 대상"}
+{"row_key": "SlcWDwGdoM4#13", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 포스코DX 보유 유지, 신규 매수만 안 함"}
+{"row_key": "SlcWDwGdoM4#14", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 대형주 매도 후 아직 못 간 현대글로비스로 이동"}
+{"row_key": "SlcWDwGdoM4#15", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 로보스타로 이동, 9.5만·10만 원 분할 매도 목표"}
+{"row_key": "SlcWDwGdoM4#16", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[keep] 로보티즈 다 팔고 다른 종목으로 이동, 전량 청산"}
+{"row_key": "SlcWDwGdoM4#17", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 수소 에너지 종목으로 일진하이솔루스 찍어 드림"}
+{"row_key": "SlcWDwGdoM4#19", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-list", "note": "[R-list] 로봇 센서·액추에이터 종목 나열 속 현대오토에버, 개별 의견 없음"}
+{"row_key": "SlcWDwGdoM4#21", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 115만·120만 원에 다 때리고 이동, 전량 매도 계획"}
+{"row_key": "SlcWDwGdoM4#23", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 로보티즈 팔고 엔젤로보틱스로 이동"}
+{"row_key": "SlcWDwGdoM4#24", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 한미반도체 판 돈으로 퀄리타스반도체로 이동"}
+{"row_key": "SlcWDwGdoM4#25", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 오늘 매수 종목으로 SOS랩 제시"}
+{"row_key": "SlcWDwGdoM4#26", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 한미반도체 판 돈으로 AD테크놀로지로 이동"}
+{"row_key": "SlcWDwGdoM4#27", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 한미반도체 판 돈으로 SNS텍으로 이동"}
+{"row_key": "SlcWDwGdoM4#28", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 오늘 매수 피지컬AI 종목으로 아진엑스텍 제시"}
+{"row_key": "SlcWDwGdoM4#29", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 2.1만 원 50%, 2.2만 원 나머지 분할 매도 목표"}
+{"row_key": "SlcWDwGdoM4#30", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 수소 에너지 종목으로 일진다이아 찍어 드림"}
+{"row_key": "SlcWDwGdoM4#31", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 로보티즈 팔고 에브리봇으로 이동"}
+{"row_key": "TfgVKNedtJo#1", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 본주는 아직 사지 말라, 120만 아래 분할 매수 계획(조건부)"}
+{"row_key": "TfgVKNedtJo#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 적어도 5.5만~6.5만 원까지 간다는 보유 전망"}
+{"row_key": "TfgVKNedtJo#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 3,000원 돌파 전까지 무대응 보유"}
+{"row_key": "TfgVKNedtJo#6", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 지지 못하고 더 빠지나 물린 것 그냥 보유"}
+{"row_key": "TfgVKNedtJo#7", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 카지노 바닥권, 파라다이스 한번 매수해 보라"}
+{"row_key": "TfgVKNedtJo#8", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 재건 테마 순환매로 도화엔지니어링 권함"}
+{"row_key": "TfgVKNedtJo#11", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 재건 테마 순환매로 포스코인터내셔널 권함"}
+{"row_key": "TfgVKNedtJo#12", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 원전주 속도 조절, 9만~10만 원 지지 못하고 더 빠진다"}
+{"row_key": "TfgVKNedtJo#13", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[keep] 한진칼 이미 팔았다, 전량 청산"}
+{"row_key": "TfgVKNedtJo#19", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] SY스틸텍 3,000원 돌파할 때까지 무대응 보유"}
+{"row_key": "TjdqMei1Pzw#1", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 연기금 매물 조정 경고, 30만 원 지지 여부로 판단(조건부)"}
+{"row_key": "TjdqMei1Pzw#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 조정 때 삼성SDI로 피난, 65만~70만 원에서 대응"}
+{"row_key": "TjdqMei1Pzw#3", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 조정 구간, 250만 원 지지 여부로 판단(조건부)"}
+{"row_key": "TjdqMei1Pzw#4", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-title", "note": "[R-title] 제목 '피신할 삼성그룹 주도주', 발췌 '(삼)바와 에피스홀딩스'로 피난"}
+{"row_key": "TjdqMei1Pzw#5", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 장 나빠 욕심 내지 말라(차익 권유), 매도 범위 불명"}
+{"row_key": "TjdqMei1Pzw#8", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 찍어 준 종목, 16만·17만 원 분할 매도 목표"}
+{"row_key": "TjdqMei1Pzw#9", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 25만~26만 원 오면 때리셔야, 그 이상 안 본다(매도 권유)"}
+{"row_key": "TjdqMei1Pzw#10", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 한전기술 16만 원대 절반 매도, 나머지 보유"}
+{"row_key": "TjdqMei1Pzw#11", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 조정 때 피난 갈 종목으로 에피스홀딩스, 60만 원 대응"}
+{"row_key": "Ukc5_gazH3Q#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 오늘 50% 매도 후 나머지 보유, 일부 매도라 positive"}
+{"row_key": "Ukc5_gazH3Q#3", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 15,000원에 50% 매도 후 보유, 일부 매도라 positive"}
+{"row_key": "Ukc5_gazH3Q#6", "resolved": true, "role": "comparison", "stance": "neutral", "speaker": "n/a", "rule": "R-sector", "note": "[R-sector] 조선주는 내년이라며 대신 동성화인텍을 원픽으로 제시, 비교 대상"}
+{"row_key": "Ukc5_gazH3Q#7", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] '하나 생명'(한화생명 추정, 하나오션=한화오션 표기와 같음)으로 이동 전략"}
+{"row_key": "Ukc5_gazH3Q#8", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] DB 매도 자금을 52주 최저 붕괴한 AD테크놀로지로 이동 전략"}
+{"row_key": "Ukc5_gazH3Q#9", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] DB 반 매도 자금 이동 대상으로 대한제강 제시"}
+{"row_key": "Ukc5_gazH3Q#10", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] DB 반 매도 자금 이동 대상으로 비츠로테크 제시"}
+{"row_key": "Ukc5_gazH3Q#11", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[keep] 12,000원에 다 매도하고 화성밸브로 교체, 전량 청산이라 neutral"}
+{"row_key": "Ukc5_gazH3Q#12", "resolved": true, "role": "comparison", "stance": "neutral", "speaker": "n/a", "rule": "R-sector", "note": "[R-sector] 조선주는 내년이라며 대신 동성화인텍을 원픽으로 제시, 비교 대상"}
+{"row_key": "Ukc5_gazH3Q#13", "resolved": true, "role": "comparison", "stance": "neutral", "speaker": "n/a", "rule": "R-sector", "note": "[R-sector] 조선주는 내년이라며 대신 동성화인텍을 원픽으로 제시, 비교 대상"}
+{"row_key": "VcJxec-8_2w#4", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 feat 나열만, 발췌 없음"}
+{"row_key": "VcJxec-8_2w#5", "resolved": true, "role": "comparison", "stance": "neutral", "speaker": "n/a", "rule": "R-sector", "note": "[R-sector] 오르비텍은 적자라 우진엔텍이 우선순위, 비교 대상"}
+{"row_key": "VcJxec-8_2w#8", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 팔아서 우진엔텍 교체+비율 매도 언급, 매도 범위 불명"}
+{"row_key": "WLXBwy1jvIg#1", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 연휴 뒤 급락 예상, 24만 원대 오면 사고 그전엔 안 산다"}
+{"row_key": "WLXBwy1jvIg#2", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 7~10% 빠져 160만 원대 오면 사고 그전엔 안 산다"}
+{"row_key": "WLXBwy1jvIg#3", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 쌍바닥 피지컬AI 종목으로 '이런 것도 살래요'"}
+{"row_key": "WLXBwy1jvIg#4", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 그래프 위치 좋고 거래 붙으면 크게 간다고 봄"}
+{"row_key": "WLXBwy1jvIg#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 바닥 수렴한 다음 타자로 아진엑스텍 매수"}
+{"row_key": "WLXBwy1jvIg#6", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 후성 등 100% 매도하고 옆에도 안 간다, 회피 권유"}
+{"row_key": "WLXBwy1jvIg#13", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 피지컬AI 쌍바닥 종목으로 살래요"}
+{"row_key": "WLXBwy1jvIg#15", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 갈 종목을 찾는다며 퀄리타스반도체 꼽음"}
+{"row_key": "WLXBwy1jvIg#16", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 100% 매도하고 옆에도 가지 않는다, 회피 권유"}
+{"row_key": "WLXBwy1jvIg#17", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 직전 고점 있는 가온전선 옆에도 안 간다, 회피 권유"}
+{"row_key": "WLXBwy1jvIg#18", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 삼화콘덴서 옆에도 안 간다, 회피 권유"}
+{"row_key": "WLXBwy1jvIg#19", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[keep] 범한퓨얼셀 다 끝내드렸다, 전량 청산이라 neutral"}
+{"row_key": "WLXBwy1jvIg#20", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 갈 종목을 찾는다며 칩스앤미디어 꼽음"}
+{"row_key": "WLXBwy1jvIg#21", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 피지컬AI 쌍바닥 종목으로 살래요"}
+{"row_key": "WLXBwy1jvIg#22", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 이제 다시 시작할 때 됐다고 콕 집어 체크"}
+{"row_key": "WLXBwy1jvIg#23", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 이제 다시 시작할 때 됐다고 콕 집어 체크"}
+{"row_key": "WLXBwy1jvIg#24", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 이제 다시 시작할 때 됐다고 콕 집어 체크"}
+{"row_key": "WMupR7P_6CQ#6", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 50~70% 매도 후 일부 보유, 가장 강한 종목이라 함"}
+{"row_key": "WMupR7P_6CQ#8", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 오늘 50~100% 매도, 3만~3.2만 원 오면 적극 매수"}
+{"row_key": "WMupR7P_6CQ#9", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 떨어지는 칼날이라 안 잡겠다, 두산에너빌리티 선호"}
+{"row_key": "WMupR7P_6CQ#11", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[keep] 50% 매도 후 15만 원대 100% 매도, 전량 청산 계획"}
+{"row_key": "WMupR7P_6CQ#12", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 2~30% 매수는 괜찮으나 100만 원까지 빠질 수 있는 칼날"}
+{"row_key": "WMupR7P_6CQ#13", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 목표 16만 원, 14~15만 원에 반 매도, 일부 매도라 positive"}
+{"row_key": "WMupR7P_6CQ#14", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[keep] 단타 포지션 100% 매도(청산), 전량 청산이라 neutral"}
+{"row_key": "WMupR7P_6CQ#16", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 130불에서 50% 또는 전량 매도 후 이동, 매도 범위 불명"}
+{"row_key": "Wzv1k9YaKiM#3", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[keep] 9만 원 넘을 때 매도해 SK하이닉스 레버리지로 교체 권유"}
+{"row_key": "Wzv1k9YaKiM#4", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[keep] 130만 원대 팔아 SK하이닉스 레버리지로 교체 권유"}
+{"row_key": "X6qHOWLuH6E#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 제목 '하이닉스 말고 삼성전자' 장기투자 매수, R-title 채널 화자"}
+{"row_key": "X6qHOWLuH6E#3", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 feat 나열만, 자막 없음"}
+{"row_key": "X6qHOWLuH6E#4", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 feat 나열만, 자막 없음"}
+{"row_key": "X6qHOWLuH6E#5", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 feat 나열만, 자막 없음"}
+{"row_key": "X6qHOWLuH6E#6", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 feat 나열만, 자막 없음"}
+{"row_key": "X6qHOWLuH6E#9", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 feat 나열만, 자막 없음"}
+{"row_key": "XS2YNUxoEbk#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 퓨처엠 팔아 이동, 6만~6.5만 원에서 50~70% 분할 매도"}
+{"row_key": "XS2YNUxoEbk#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 11,000원대는 아직 사도 된다, 14,500원 대응"}
+{"row_key": "XS2YNUxoEbk#3", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 9만~9.5만 원에서 50% 매도, 일부 매도라 positive"}
+{"row_key": "XS2YNUxoEbk#4", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 급등분 50% 챙기고 나머지 보유"}
+{"row_key": "XS2YNUxoEbk#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 루닛과 함께 50% 익절 후 나머지 보유"}
+{"row_key": "XS2YNUxoEbk#6", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[keep] 포스코퓨처엠 다 팔았다, 전량 청산이라 neutral"}
+{"row_key": "XS2YNUxoEbk#7", "resolved": true, "role": "comparison", "stance": "neutral", "speaker": "n/a", "rule": "R-sector", "note": "[R-sector] 홀딩스보다 TCC스틸·넥스틸 같은 가벼운 철강주, 비교 대상"}
+{"row_key": "XS2YNUxoEbk#9", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 틈새 전략으로 사서 3일 반응 보겠다"}
+{"row_key": "XS2YNUxoEbk#10", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 아직 사도 되는 철강주로 넥스틸 꼽음"}
+{"row_key": "XS2YNUxoEbk#11", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 오늘 포스코엠텍 사서 3일 보겠다"}
+{"row_key": "XS2YNUxoEbk#12", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 꼽을 종목으로 칩스앤미디어를 꺼내 드리겠다"}
+{"row_key": "XS2YNUxoEbk#13", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 8.3만 원부터 20%씩, 9만 원 넘으면 다 매도, 전량 청산 계획"}
+{"row_key": "XS2YNUxoEbk#14", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 아직 사도 되는 철강주로 휴스틸 꼽음(자막 '슈스 스틸')"}
+{"row_key": "XS2YNUxoEbk#15", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 찍어준 종목 슈팅, 9~10달러에서 단타로 챙기라, 매도 범위 불명"}
+{"row_key": "XS2YNUxoEbk#16", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 4달러 50% 매도, 5달러 넘으면 다 판다, 전량 청산 계획"}
+{"row_key": "XS2YNUxoEbk#17", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 27달러 50% 매도, 상단 매도·하단 매수 박스 매매"}
+{"row_key": "XZjKfdK87tw#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 급락 때 적극 매수 권유, 어제부터 레츠고, 200만 원 돌파 관건"}
+{"row_key": "XZjKfdK87tw#3", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 feat 나열만, 발췌 없음"}
+{"row_key": "XZjKfdK87tw#5", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] '삼성전자 SK닉스 SK 삼성전기' 같이 보라는 나열만"}
+{"row_key": "XZjKfdK87tw#9", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 feat 나열만, 발췌 없음"}
+{"row_key": "XiSGBlA0wCY#1", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[keep] 100% 매도해 에피스홀딩스로 이동, 전량 청산이라 neutral"}
+{"row_key": "XiSGBlA0wCY#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 역배열이 정배열 되려 하고 120선 시도한다고 봄"}
+{"row_key": "XiSGBlA0wCY#3", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 역배열 6개월 보유 후 120일선 오면 매도, 매도 범위 불명"}
+{"row_key": "XiSGBlA0wCY#4", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 매도 신호 뒤 저점 깨, 18~19만 원 오면 또 매도"}
+{"row_key": "XiSGBlA0wCY#5", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 20일선 22만 원 오면 매도, 반등 대기"}
+{"row_key": "XiSGBlA0wCY#6", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 20일선이 이번 목표, 오면 매도"}
+{"row_key": "XiSGBlA0wCY#7", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 역배열이라 6개월 보유, 120일선 7~8만 원까지"}
+{"row_key": "XiSGBlA0wCY#9", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 13~15만 원 매수, 20~22만 원 매도 박스 매매"}
+{"row_key": "XiSGBlA0wCY#10", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 120선 위라 20만 원대에서 매도해야, 매도 권유"}
+{"row_key": "XiSGBlA0wCY#12", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 역배열 진행 중, 3만~3.3만 원에서 재매수"}
+{"row_key": "XiSGBlA0wCY#13", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 추가 매수 가격 9~10만 원 제시"}
+{"row_key": "XiSGBlA0wCY#15", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 다 매도 후 7.5~8만 원에 재매수, 매도·재매수 양쪽"}
+{"row_key": "XiSGBlA0wCY#16", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 역배열 6개월 보유, 35~40만 원 오면 대응"}
+{"row_key": "XiSGBlA0wCY#17", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 바이오로직스 판 자금을 에피스홀딩스로 이동"}
+{"row_key": "Xx3edKwN5rI#1", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 실적 발표 전 하락, 이후 상승 시나리오"}
+{"row_key": "Xx3edKwN5rI#3", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 feat 나열만, 발췌 없음"}
+{"row_key": "Xx3edKwN5rI#4", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 삼성그룹 밸류체인 소형주 에스앤에스텍에 집중하겠다"}
+{"row_key": "Xx3edKwN5rI#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 한올 50% 매도 자금 옮길 후보로 ABL바이오 제시"}
+{"row_key": "Xx3edKwN5rI#6", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 120일선 근처 16,000원 무조건 매도하라, 매도 권유"}
+{"row_key": "Xx3edKwN5rI#7", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 물량 늘리기 전략이나 단기는 더 누른다고 봄"}
+{"row_key": "Xx3edKwN5rI#8", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 18,000원 매수·지지, 25,000~27,000원 매도 박스 매매"}
+{"row_key": "Xx3edKwN5rI#11", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-recap", "note": "[R-recap] 블랙록 매도 예고가 맞았다고 돌아보기만, 지금 의견 없음"}
+{"row_key": "Xx3edKwN5rI#13", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-recap", "note": "[R-recap] 블랙록 매도 예고가 맞았다고 돌아보기만, 지금 의견 없음"}
+{"row_key": "Xx3edKwN5rI#14", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 5,700원 진입, 9,000원 목표에서 매도 계획"}
+{"row_key": "Xx3edKwN5rI#15", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 120일선 반등해도 60만 원만 가도 매도하라, 매도 권유"}
+{"row_key": "Xx3edKwN5rI#18", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-recap", "note": "[R-recap] 블랙록 매도 예고가 맞았다고 돌아보기만, 지금 의견 없음"}
+{"row_key": "ZH38hmPmosY#14", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-list", "note": "[R-list] 피지컬AI 주도주 설명 중 로봇주 예로 이름만 나열"}
+{"row_key": "ZH38hmPmosY#16", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-list", "note": "[R-list] 피지컬AI 주도주 설명 중 로봇주 예로 이름만 나열"}
+{"row_key": "ZH38hmPmosY#20", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 비에이치아이 매도 자금을 범한퓨얼셀로 이동하라고 권유"}
+{"row_key": "ZaAhRs4PpQ0#1", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 제목·발췌: 하이닉스 20% 투매 대비, 쌍바닥 시험 하락 경고"}
+{"row_key": "ZaAhRs4PpQ0#2", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 제목·발췌: 삼성전자 27만~25만 원까지 하락 대비 경고"}
+{"row_key": "ZaAhRs4PpQ0#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 물타기 대신 대동기어 증자 게임 하라고 권유"}
+{"row_key": "ZaAhRs4PpQ0#8", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 후성 팔아서 하나기술로 갈아타라고 시청자에게 매도 권유"}
+{"row_key": "ZaAhRs4PpQ0#10", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 물타기 대신 뉴로메카 증자 게임 하라고 권유"}
+{"row_key": "ZaAhRs4PpQ0#17", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 시청자 질문에 진행자가 물 타지 말라, 상폐 위험 답변"}
+{"row_key": "ZsC9fkKr92o#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 27~28만 원 목표, 2~30% 상승 전제. 목표가 매도는 상승 후 계획"}
+{"row_key": "ZsC9fkKr92o#3", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 130만 원 돌파 시 때리겠다는 목표가 매도만, 매도 범위 불명"}
+{"row_key": "ZsC9fkKr92o#4", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 목표 구간 오면 같이 때리겠다, 매도 범위 불명"}
+{"row_key": "bKy_gBvYIYg#1", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 4천 원대 덜고 2,200~2,500원에 사라는 박스 매매. 차트 해설은 진행자"}
+{"row_key": "bKy_gBvYIYg#2", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-title", "note": "[R-title] 제목 feat 나열만, 발췌 없음"}
+{"row_key": "bKy_gBvYIYg#3", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-title", "note": "[R-title] 제목 feat 나열만, 발췌 없음"}
+{"row_key": "bKy_gBvYIYg#4", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-title", "note": "[R-title] 제목 나열·회장 사주 풀이뿐, 주가 의견 없음"}
+{"row_key": "bKy_gBvYIYg#5", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-title", "note": "[R-title] 제목 '4,000원 폭등 시나리오 ???' 시나리오형, 발췌 없음"}
+{"row_key": "brnKYFG4o4E#2", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-recap", "note": "[R-recap] 20만 원대 매수 기회를 놓친 회고·교훈, 현재 방향 의견 불명"}
+{"row_key": "brnKYFG4o4E#3", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 의장 송치 악재에 15·17만 원 오면 오히려 사겠다"}
+{"row_key": "brnKYFG4o4E#8", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 지금 바닥권 종목 실험대로 콕 집어 제시, 싸게 사야 한다는 맥락"}
+{"row_key": "brnKYFG4o4E#9", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 지수 비중 설명 속 'SK', 종목 지칭 불분명"}
+{"row_key": "brnKYFG4o4E#14", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 바닥권 종목으로 콕 집어 제시, 제목 바닥주 feat 금호석유"}
+{"row_key": "ckgYtusSgFg#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 30%만 코렌텍·글로비스로 옮겼다 다시 복귀, 나머지 보유"}
+{"row_key": "ckgYtusSgFg#2", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 15~17만 원 회복 못하면 반 매도 후 10~12만 원 대비, 조건부"}
+{"row_key": "ckgYtusSgFg#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 오토에버보다 모양 좋다며 30% 이동 대상으로 권유"}
+{"row_key": "ckgYtusSgFg#7", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 50%만 팔아 이동, 나머지 보유(일부 매도 R-sell)"}
+{"row_key": "ckgYtusSgFg#9", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 가스공사 매도 자금 이동 대상으로 제시"}
+{"row_key": "ckgYtusSgFg#11", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 30~50% 갈 가능성 종목으로 이동 권유"}
+{"row_key": "d-Apmn9ZrI4#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 현대건설 50% 매도, 나머지 보유(R-sell 일부 매도)"}
+{"row_key": "d-Apmn9ZrI4#3", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 하이닉스 안 판다, 저점 매수분 그냥 둔다"}
+{"row_key": "d-Apmn9ZrI4#4", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 고려아연 애매하니 팔아 현금화·이동하라고 시청자에게 권유"}
+{"row_key": "d-Apmn9ZrI4#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 바닥권 종목으로 이동한다며 현대제철 포함"}
+{"row_key": "d-Apmn9ZrI4#6", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 풍산 팔아 현금화·이동하라고 시청자에게 매도 권유"}
+{"row_key": "d-Apmn9ZrI4#9", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 바닥권 종목으로 이동한다며 녹십자 포함"}
+{"row_key": "d-Apmn9ZrI4#11", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 삼성전자 안 판다, 저점 매수분 그냥 둔다"}
+{"row_key": "d-Apmn9ZrI4#12", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-title", "note": "[R-title] 제목 '급등주 팔고 이 종목 보세요! 넥스틸·SKIET', 매수 방향"}
+{"row_key": "d-Apmn9ZrI4#14", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 무상신주 상장일 27·28만 원에 주문 깔아 두겠다(매수 맥락)"}
+{"row_key": "d-Apmn9ZrI4#15", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 바닥권 종목으로 이동한다며 삼성에피스홀딩스 포함"}
+{"row_key": "fRg1sheBwUk#4", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 feat 나열만, 발췌 없음"}
+{"row_key": "fRg1sheBwUk#5", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 feat 나열만, 발췌 없음"}
+{"row_key": "fXQciROKiJQ#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 이승조: 거버넌스로 글로비스 먼저 움직일 가능성, 우선순위로"}
+{"row_key": "fXQciROKiJQ#3", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목 feat 나열만, 발췌 없음"}
+{"row_key": "fXQciROKiJQ#4", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] 제목·설명 나열만, 발췌 없음"}
+{"row_key": "fXQciROKiJQ#7", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 이승조: 오토에버 먼저 움직일 가능성, 우선순위로 잡아야"}
+{"row_key": "fXQciROKiJQ#8", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 이승조: HL만도 상대 비교로 더 많이 갈 수 있다"}
+{"row_key": "fXQciROKiJQ#14", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 이승조: SL 상대 비교로 더 많이 갈 수 있다"}
+{"row_key": "fXQciROKiJQ#15", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 현대차 박스권, 지금 사도 되나 20~30% 오르면 팔아야(R-sell 박스)"}
+{"row_key": "gQFtixBTFBA#3", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 공매도 금지 시 날아간다, 에코프로보다 이쪽 보겠다"}
+{"row_key": "gQFtixBTFBA#9", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 에코프로 대신 현대제철·SL 같은 것 하겠다"}
+{"row_key": "gQFtixBTFBA#10", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 사 놓으라 권유, 12~13만 원 매수 후 반만 매도(일부 매도)"}
+{"row_key": "gQFtixBTFBA#11", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 저가 넥스틸은 오히려 먹을 게 많아졌다"}
+{"row_key": "gQFtixBTFBA#14", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] SL 같은 것 하겠다, 먹을 게 많다"}
+{"row_key": "gQFtixBTFBA#15", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 에코프로 대신 한화오션 같은 미국 투자 대상 하겠다"}
+{"row_key": "gQFtixBTFBA#16", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] ETF 하위 미코·SPG 사겠다"}
+{"row_key": "gQFtixBTFBA#17", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] ETF 하위 미코·SPG 사겠다"}
+{"row_key": "gnMS8UJtwBo#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 진행자가 대동도 대동기어처럼 바닥권 상승 여력 있다고 봄"}
+{"row_key": "gnMS8UJtwBo#4", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sell] 현대건설 50% 매도 사인, 나머지 보유 → 일부 매도"}
+{"row_key": "gnMS8UJtwBo#5", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[R-sell] 진행자 매도 사인 100% 나감 → 전량 청산"}
+{"row_key": "gnMS8UJtwBo#6", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[R-sell] 저점 매수 후 100% 매도 사인 → 전량 청산"}
+{"row_key": "gnMS8UJtwBo#7", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 진행자가 KCTC 4천→6천 원 50% 기대 제시"}
+{"row_key": "hg8iGFhd1iI#1", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[codebook] 20만 원 지지 확인돼야 한다는 조건부 대응"}
+{"row_key": "hg8iGFhd1iI#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-weak] 관광객 수혜 허실 전략 종목으로 콕 집어 판단 권유"}
+{"row_key": "hg8iGFhd1iI#6", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-list", "note": "[R-list] 중국 지분 관련주 나열 중 조건부 언급, 독자 의견 약함"}
+{"row_key": "hg8iGFhd1iI#8", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 북한 카드 시 바닥권에서 슈팅 가능, 새로 시작하는 종목"}
+{"row_key": "hg8iGFhd1iI#12", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 거버넌스·북방 재료로 9~10만 원 슈팅 가능"}
+{"row_key": "hg8iGFhd1iI#14", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[R-sell] 추격 매수 말고 급락 후 눌림에 들어가라 → 조건부 양쪽"}
+{"row_key": "hg8iGFhd1iI#19", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] 18~19만 원에서 다 매도하고 이동하라고 권함"}
+{"row_key": "hg8iGFhd1iI#20", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 바닥권 실적 개선 중국 기업 두 종목 중 하나로 제시"}
+{"row_key": "hg8iGFhd1iI#21", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[R-sell] 추격 매수 말고 급락 후 눌림에 들어가라 → 조건부 양쪽"}
+{"row_key": "hg8iGFhd1iI#22", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-sell", "note": "[R-sell] SM 9만 원대 비율 매도(일부) → positive"}
+{"row_key": "hg8iGFhd1iI#23", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 50만 원 지지까지 순환 상승, 내년 주도주 전망"}
+{"row_key": "hg8iGFhd1iI#24", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] SY 중심 재건주 전략으로 제시"}
+{"row_key": "hg8iGFhd1iI#25", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 전진건설로봇을 추세 보유 전략 종목으로 제시"}
+{"row_key": "i71GdM8sY58#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 거버넌스 게임, 주가 이제부터 움직일 것"}
+{"row_key": "i71GdM8sY58#4", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 제목 시나리오형 나열, 발췌 없음"}
+{"row_key": "i71GdM8sY58#5", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 제목 시나리오형 나열, 발췌 없음"}
+{"row_key": "i71GdM8sY58#6", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 가장 많이 빠져 요새 집중, 1년 거버넌스 게임"}
+{"row_key": "i71GdM8sY58#11", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[R-sell] 소비재 100% 매도 → 전량 청산"}
+{"row_key": "i71GdM8sY58#13", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[R-sell] 소비재 100% 매도 → 전량 청산"}
+{"row_key": "i71GdM8sY58#14", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[R-sell] 소비재 100% 매도 → 전량 청산"}
+{"row_key": "jc0zcRlxCH0#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-weak] 1월 실적까지 3개월 느긋하게 보라고 권함"}
+{"row_key": "jc0zcRlxCH0#3", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-weak] 소부장 순환매로 3개월 느긋하게 보라고 권함"}
+{"row_key": "jc0zcRlxCH0#4", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-weak] 소부장 순환매로 3개월 느긋하게 보라고 권함"}
+{"row_key": "jc0zcRlxCH0#7", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 135만 원 도달을 기다리는 6개월 전략"}
+{"row_key": "jc0zcRlxCH0#8", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-weak] 소부장 순환매로 3개월 느긋하게 보라고 권함"}
+{"row_key": "mje1Dvi1CuQ#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-speaker] 진행자 이승조가 신주 상장 후 내년 3월까지 따블 예상"}
+{"row_key": "n-Q19JJCfKk#1", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목 feat 나열"}
+{"row_key": "n-Q19JJCfKk#2", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목 '운명!' 물음형"}
+{"row_key": "n-Q19JJCfKk#3", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목 '운명!' 물음형"}
+{"row_key": "n-Q19JJCfKk#4", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목 feat 나열"}
+{"row_key": "n-Q19JJCfKk#8", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목 feat 나열"}
+{"row_key": "o0aEwAdoiTU#3", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 차익 자금을 옮길 하단 종목으로 제시"}
+{"row_key": "o0aEwAdoiTU#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sell] 상한가 50% 매도, 나머지 1만5천 원까지 보유"}
+{"row_key": "o0aEwAdoiTU#6", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 13~15만 매수, 18만 오면 매도하는 박스 전략"}
+{"row_key": "o0aEwAdoiTU#7", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 20~22만 원 오면 일단 때린다, 매도 범위 불명"}
+{"row_key": "o0aEwAdoiTU#8", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 내일 때린다, 매도 범위 불명"}
+{"row_key": "o0aEwAdoiTU#9", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sell] 13만 원대 50% 매도 후 나머지 단계적 상승 전망"}
+{"row_key": "o0aEwAdoiTU#10", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sell] 오늘 20% 일부 매도, 속도 보며 대응"}
+{"row_key": "o0aEwAdoiTU#11", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 매도 자금을 옮길 하단 종목으로 제시"}
+{"row_key": "o0aEwAdoiTU#12", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sell] 50% 매도 후 나머지 1만5천 원 목표 보유"}
+{"row_key": "o0aEwAdoiTU#13", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 18만 원대 매도분을 13~15만 원대 재매수 권유"}
+{"row_key": "o0aEwAdoiTU#14", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 매도 자금을 옮길 하단 종목으로 제시"}
+{"row_key": "o0aEwAdoiTU#15", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 매도 자금을 옮길 하단 종목으로 제시"}
+{"row_key": "oX7mtI7xrAk#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 추격매수 금지, 160~170만 원 오면 무조건 50% 매수"}
+{"row_key": "oX7mtI7xrAk#9", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] SK하이닉스보다 소부장 대안으로 권함"}
+{"row_key": "oX7mtI7xrAk#10", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 바닥 패턴 종목 매수 권해 드리겠다"}
+{"row_key": "oX7mtI7xrAk#11", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 바닥 패턴 종목 매수 권해 드리겠다"}
+{"row_key": "ohNekDNL88w#3", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] 18만 원 때리라 했고 13만 원에도 때리라고 권함"}
+{"row_key": "ohNekDNL88w#4", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 7만 원 올 때까지 주무시라(보유)"}
+{"row_key": "ohNekDNL88w#8", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 11만 원 올 때까지 주무시라(보유)"}
+{"row_key": "ohNekDNL88w#9", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 진행자가 신세계 사겠다고 밝힘"}
+{"row_key": "ohNekDNL88w#10", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 진행자가 호텔신라 사겠다고 밝힘"}
+{"row_key": "ohNekDNL88w#13", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-list] 중국 관련주 나열, 방향 불명"}
+{"row_key": "ohNekDNL88w#14", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-sell", "note": "[R-sell] ETF 1위 레인보우 비율 매도 후 순환 → 일부 매도"}
+{"row_key": "ohNekDNL88w#15", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 레인보우 팔아 미코·주성으로 다시 들어가라"}
+{"row_key": "ohNekDNL88w#16", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[codebook] 11만 원 올 때까지 주무시라(보유)"}
+{"row_key": "ohNekDNL88w#17", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sector] 유니온머티리얼즈보다 현대비앤지스틸이 낫다"}
+{"row_key": "pRUc_x0PP-o#1", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목·설명 나열만"}
+{"row_key": "pRUc_x0PP-o#2", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목·설명 나열만"}
+{"row_key": "pRUc_x0PP-o#3", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목·설명 나열만"}
+{"row_key": "pRUc_x0PP-o#4", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목·설명 나열만"}
+{"row_key": "pRUc_x0PP-o#5", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목·설명 나열만"}
+{"row_key": "pRUc_x0PP-o#6", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목·설명 나열만"}
+{"row_key": "pRUc_x0PP-o#7", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목·설명 나열만"}
+{"row_key": "pRUc_x0PP-o#8", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목·설명 나열만"}
+{"row_key": "pRUc_x0PP-o#9", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목·설명 나열만"}
+{"row_key": "qfbrFl9Np7M#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 윗꼬리 눌림목에서 코렌텍 매매하겠다"}
+{"row_key": "qfbrFl9Np7M#2", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[R-sell] 뷰노 털고 다른 걸로 간다, 진행자 청산"}
+{"row_key": "qfbrFl9Np7M#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 거래 급증 세력주, 녹십자MS·코렌텍으로 한다"}
+{"row_key": "qfbrFl9Np7M#10", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 6,500원이면 8~9천 원까지 당길 것, 상승 예상"}
+{"row_key": "qfbrFl9Np7M#11", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-list", "note": "[R-list] 후보로 '볼래요?' 나열만, 최종 선택은 녹십자MS·코렌텍"}
+{"row_key": "qfbrFl9Np7M#13", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-recap", "note": "[R-recap] 어제 DK락 판 것 회고, 지금 의견 없음"}
+{"row_key": "qfbrFl9Np7M#14", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] 넥스틸 1.5만 원에 내놓고 안 산다, 매도 권유"}
+{"row_key": "qo4hvn94rcI#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sell] 16만 원 50% 매도, 나머지 보유"}
+{"row_key": "qo4hvn94rcI#3", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sell] 일부만 매도, 50%는 정상회담까지 보유"}
+{"row_key": "qo4hvn94rcI#8", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sell] 11만~12만 원 오면 50% 매도"}
+{"row_key": "qo4hvn94rcI#9", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sell] 일부만 매도, 50%는 정상회담까지 보유"}
+{"row_key": "qo4hvn94rcI#12", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 두산밥캣 8만 원 돌파, 고점 돌파할 것"}
+{"row_key": "qo4hvn94rcI#14", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] LS일렉 투신 매도, 1년 동안 옆에도 안 간다"}
+{"row_key": "qo4hvn94rcI#15", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 수주 들어올 것, 한화솔루션 앞으로 추세"}
+{"row_key": "rKDbFKAZYLM#1", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목 feat 나열"}
+{"row_key": "rKDbFKAZYLM#2", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목 feat 나열"}
+{"row_key": "rKDbFKAZYLM#3", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목 feat 나열"}
+{"row_key": "rKDbFKAZYLM#4", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목 feat 나열"}
+{"row_key": "rKDbFKAZYLM#5", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-title", "note": "[R-title] 제목 '지금 안 사면 후회한다?' 물음표형, 자막 없음"}
+{"row_key": "rKDbFKAZYLM#6", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목 feat 나열"}
+{"row_key": "rKDbFKAZYLM#7", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 설명 해시태그만"}
+{"row_key": "rKDbFKAZYLM#8", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 설명 해시태그만"}
+{"row_key": "rKDbFKAZYLM#9", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 설명 해시태그만"}
+{"row_key": "sMZU1dinxSM#1", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목 feat 나열"}
+{"row_key": "sMZU1dinxSM#2", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목 인수전 소재일 뿐 방향 없음"}
+{"row_key": "sMZU1dinxSM#3", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목 feat 나열"}
+{"row_key": "sMZU1dinxSM#4", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목 feat 나열"}
+{"row_key": "sMZU1dinxSM#5", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목 feat 나열"}
+{"row_key": "sMZU1dinxSM#6", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목 feat 나열"}
+{"row_key": "sMZU1dinxSM#7", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목·설명 나열"}
+{"row_key": "rgpJHXyvHY0#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-speaker", "note": "[R-speaker] 반말 '나는 CJN을 살래'는 진행자, 출연자도 동조"}
+{"row_key": "uSVsXjRDWfs#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[R-sell] 9만 원 돌파 시 50% 매도, 일부 매도"}
+{"row_key": "uSVsXjRDWfs#2", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 13만 원 돌파 시 매도, 매도 범위 불명"}
+{"row_key": "uSVsXjRDWfs#3", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 갈아탈 후보 셋 중 하나로 매수 권유"}
+{"row_key": "uSVsXjRDWfs#5", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 제목·설명 나열만, 발췌 없음"}
+{"row_key": "uSVsXjRDWfs#6", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 포스코퓨처엠 팔아서 교체하라고 시청자에 매도 권유"}
+{"row_key": "uSVsXjRDWfs#10", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-recap", "note": "[R-recap] 우크라 재건으로 이미 챙겨줬다는 회고뿐"}
+{"row_key": "uSVsXjRDWfs#11", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 갈아탈 후보 셋 중 하나로 매수 권유"}
+{"row_key": "uSVsXjRDWfs#12", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 갈아탈 후보 셋 중 하나로 매수 권유"}
+{"row_key": "uSVsXjRDWfs#13", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 한중엔시에스 오늘 팔라고 시청자에 매도 권유"}
+{"row_key": "v8QOR8W_qqE#4", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] '하나 오션 요거' 언급뿐, 방향 불분명"}
+{"row_key": "v8QOR8W_qqE#5", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 보유하다 급등 시 팔아 버린다, 매도 범위 불명"}
+{"row_key": "v8QOR8W_qqE#6", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 보유자 영역, 1.4만~1.5만 원 매도, 매도 범위 불명"}
+{"row_key": "v8QOR8W_qqE#8", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[R-sell] 한미반도체 100% 다 팔았다, 진행자 전량 청산"}
+{"row_key": "v8QOR8W_qqE#9", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "keep", "note": "[R-sell] HPSP 100% 다 팔았다, 진행자 전량 청산"}
+{"row_key": "v8QOR8W_qqE#10", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[keep] '한선 엔지니어링 여러 돌립니다' 방향 불분명"}
+{"row_key": "v8QOR8W_qqE#12", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] KCS 물량대, 다 털고 나오라 권유"}
+{"row_key": "v8QOR8W_qqE#13", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 라온시큐어 지금 왜 보나, 테마 휘둘리지 마라"}
+{"row_key": "v8QOR8W_qqE#14", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[keep] 잘못 물리면 7천 원까지 빠진다 경고"}
+{"row_key": "v8QOR8W_qqE#15", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] 디케이락 안 한다, 1.2만 원에 다 때리라 했다"}
+{"row_key": "v8QOR8W_qqE#16", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 화성밸브 1만 원에 다 때려 버릴 것, 전량 청산 계획"}
+{"row_key": "v95j-oDA-S8#1", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[R-sell] 28.5만~25.5만 원 박스 롱숏"}
+{"row_key": "v95j-oDA-S8#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 에너빌리티 대신 비츠로테크 세력주 하겠다"}
+{"row_key": "v95j-oDA-S8#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 아진엑스텍 세력주로 대응"}
+{"row_key": "v95j-oDA-S8#6", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 1.7만 원 넘으면 때린다, 매도 범위 불명"}
+{"row_key": "v95j-oDA-S8#8", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] X게이트는 이제 옆에도 안 간다"}
+{"row_key": "v95j-oDA-S8#9", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[R-sell] 195만~165만 원 박스 롱숏"}
+{"row_key": "v95j-oDA-S8#10", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 100만 원 깰 때만 사고 그전엔 안 한다, 조건부"}
+{"row_key": "v95j-oDA-S8#11", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[keep] 130만 원 오면 사고 그전엔 안 한다, 조건부"}
+{"row_key": "v95j-oDA-S8#12", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 빈집 일진하이솔루스로 이동, 간다"}
+{"row_key": "v95j-oDA-S8#13", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 오늘 찍어준 종목, 11만 원 목표"}
+{"row_key": "v95j-oDA-S8#14", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 코렌텍 세력주로 대응"}
+{"row_key": "vN3XSsn4zuw#2", "resolved": true, "role": "thesis", "stance": "mixed", "speaker": "host", "rule": "keep", "note": "[R-sell] 고점 매도 권유 후 15~17만 원 오면 관심, 박스"}
+{"row_key": "vN3XSsn4zuw#3", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 제목에만 등장, 발췌 없음"}
+{"row_key": "vN3XSsn4zuw#6", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 설명 태그에만 등장"}
+{"row_key": "vN3XSsn4zuw#7", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 설명 태그에만 등장"}
+{"row_key": "vN3XSsn4zuw#8", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] SNS텍 5.5만 원대, 지금 다시 산다"}
+{"row_key": "vN3XSsn4zuw#9", "resolved": true, "role": "thesis", "stance": "negative", "speaker": "host", "rule": "keep", "note": "[R-sell] 심텍 다 때리라 했고 더 빠질 수 있다"}
+{"row_key": "vIqilcN49MA#1", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-title", "note": "[R-title] 자막 없음, 제목 '15만원 파동 시나리오' 시나리오형"}
+{"row_key": "vIqilcN49MA#2", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목 feat 나열"}
+{"row_key": "vIqilcN49MA#3", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목 feat 나열"}
+{"row_key": "vIqilcN49MA#4", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목 feat 나열"}
+{"row_key": "vIqilcN49MA#5", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목 feat 나열"}
+{"row_key": "vIqilcN49MA#6", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 설명 해시태그만"}
+{"row_key": "vIqilcN49MA#7", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 설명 해시태그만"}
+{"row_key": "vIqilcN49MA#8", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 설명 해시태그만"}
+{"row_key": "vfV5plGTqxQ#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 진행자가 삼성전자·하이닉스 50% 매수 공개, 나머지 4일 결정"}
+{"row_key": "vfV5plGTqxQ#3", "resolved": true, "role": "comparison", "stance": "neutral", "speaker": "n/a", "rule": "R-sector", "note": "[R-sector] 에브리봇 원픽 주장 중 '우량주 로봇은 안 간다' 비교로 등장, 매도 권유 없음"}
+{"row_key": "vfV5plGTqxQ#5", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 두산로보틱스 5만 원대 매수 후 7만 원에서 대응 계획"}
+{"row_key": "vfV5plGTqxQ#10", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 알파벳 30% 매수 공개, 더 빠지면 다 사겠다"}
+{"row_key": "vfV5plGTqxQ#11", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 메타 600불 아래에서 사고 싶다고 진행자 본인 의견"}
+{"row_key": "wDlSgneX6pQ#4", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] '우리의 두산에너빌리티' 120일선 갭 메우기 10만 원 목표"}
+{"row_key": "wDlSgneX6pQ#6", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 1.2만 원서 반등 중, 120일선 2만 원대까지 갭 메우기 기대"}
+{"row_key": "wDlSgneX6pQ#7", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-list", "note": "[R-list] '현대글로비스 그다음에 포스코인터내셔널 조정 때는 뭐' 나열, 방향 불명"}
+{"row_key": "wDlSgneX6pQ#8", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-list", "note": "[R-list] 포스코인터내셔널과 함께 이름만 나열, 문장 불완전해 방향 불명"}
+{"row_key": "wMgaXNyAtPM#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 투매로 7월 저점 수준, 9만 원을 1차 목표로 제시"}
+{"row_key": "wMgaXNyAtPM#3", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "keep", "note": "[keep] 15만 원대 매도 후 10만·9만·8만 원 분할 재매수 계획"}
+{"row_key": "wMgaXNyAtPM#7", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 만원대 때리고 8천 재매수, 1.3만 원 반 매도 등 계단식 상승 기대"}
+{"row_key": "wjGUn6FilV0#1", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 3.2만 원에서 3.8~4.2만 원 오면 50% 매도, 일부 매도라 positive"}
+{"row_key": "wjGUn6FilV0#2", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 8만 원대에서 10~11만 원 오면 50% 매도 계획, 일부 매도"}
+{"row_key": "wjGUn6FilV0#3", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 상한가에 50% 매도, 나머지는 5~6천 원 오면 매도 = 일부 매도"}
+{"row_key": "wjGUn6FilV0#4", "resolved": true, "role": "thesis", "stance": "positive", "speaker": "host", "rule": "R-weak", "note": "[R-weak] 오르비텍 팔고 덜 오른 대우건설로 갈아타기 콕 집어 제시"}
+{"row_key": "wjGUn6FilV0#6", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 진행자가 삼성전기 다 때림(전량 매도), 다른 종목 기대 때문"}
+{"row_key": "wjGUn6FilV0#7", "resolved": true, "role": "thesis", "stance": "neutral", "speaker": "host", "rule": "R-sell", "note": "[R-sell] 진행자가 하이닉스 130만 원에 전량 매도, 딴 종목이 더 갈 것"}
+{"row_key": "wjGUn6FilV0#8", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "R-recap", "note": "[R-recap] 투매 때 사라고 했다는 회고뿐, 지금 의견 없음"}
+{"row_key": "x8tsx8pKejk#2", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목은 급등 전 매수 타점 회고 분석으로 방향 불명"}
+{"row_key": "x8tsx8pKejk#3", "resolved": true, "role": "mention", "stance": "neutral", "speaker": "n/a", "rule": "keep", "note": "[R-title] 자막 없음, 제목은 급등 전 매수 타점 회고 분석으로 방향 불명"}

@@ -1,0 +1,21 @@
+{
+  "source": "KRX KIND corpList download (searchType=13)",
+  "files": [
+    {
+      "path": "kosdaq.html",
+      "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=download&searchType=13&marketType=kosdaqMkt",
+      "market": "KOSDAQ",
+      "fetched_at_utc": "2026-12-10T06:05:12+00:00",
+      "sha256": "989048a0b7ea07389b45b56c3c94f7550090ead18cc41b34146467dadcb0d0c4",
+      "bytes": 820740
+    },
+    {
+      "path": "kospi.html",
+      "url": "https://kind.krx.co.kr/corpgeneral/corpList.do?method=download&searchType=13&marketType=stockMkt",
+      "market": "KOSPI",
+      "fetched_at_utc": "2026-12-10T06:05:11+00:00",
+      "sha256": "747334c9171de4f3c87858bacc35b5c2015911360d8c8607ee44b0aa97e5a2b2",
+      "bytes": 380690
+    }
+  ]
+}

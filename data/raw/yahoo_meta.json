@@ -1,0 +1,1300 @@
+{
+  "fetched_at_utc": "2026-12-09T08:54:35+00:00",
+  "source": "Yahoo Finance quote metadata via yfinance",
+  "symbols": {
+    "AA": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Alcoa Corporation",
+      "quoteType": "EQUITY",
+      "shortName": "Alcoa Corporation"
+    },
+    "AAOI": {
+      "currency": "USD",
+      "exchange": "NGM",
+      "longName": "Applied Optoelectronics, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Applied Optoelectronics, Inc."
+    },
+    "AAON": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "AAON, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "AAON, Inc."
+    },
+    "AAPL": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Apple Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Apple Inc."
+    },
+    "ACMR": {
+      "currency": "USD",
+      "exchange": "NGM",
+      "longName": "ACM Research, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "ACM Research, Inc."
+    },
+    "AEHR": {
+      "currency": "USD",
+      "exchange": "NCM",
+      "longName": "Aehr Test Systems, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Aehr Test Systems"
+    },
+    "AEO": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "American Eagle Outfitters, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "American Eagle Outfitters, Inc."
+    },
+    "AEVA": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Aeva Technologies, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Aeva Technologies, Inc."
+    },
+    "AGLT": {
+      "currency": "USD",
+      "exchange": "NGM",
+      "longName": "Agility Robotics, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Agility Robotics, Inc."
+    },
+    "AIXA": null,
+    "AKAM": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Akamai Technologies, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Akamai Technologies, Inc."
+    },
+    "ALAB": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Astera Labs, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Astera Labs, Inc."
+    },
+    "ALMU": {
+      "currency": "USD",
+      "exchange": "NCM",
+      "longName": "Aeluma, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Aeluma, Inc."
+    },
+    "ALRIB": null,
+    "AMAT": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Applied Materials, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Applied Materials, Inc."
+    },
+    "AMBA": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Ambarella, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Ambarella, Inc."
+    },
+    "AMD": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Advanced Micro Devices, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Advanced Micro Devices, Inc."
+    },
+    "AMKR": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Amkor Technology, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Amkor Technology, Inc."
+    },
+    "AMZN": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Amazon.com, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Amazon.com, Inc."
+    },
+    "ANT": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Anthropic, PBC",
+      "quoteType": "EQUITY",
+      "shortName": "Anthropic, PBC"
+    },
+    "AOSL": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Alpha and Omega Semiconductor Limited",
+      "quoteType": "EQUITY",
+      "shortName": "Alpha and Omega Semiconductor L"
+    },
+    "APLD": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Applied Digital Corporation",
+      "quoteType": "EQUITY",
+      "shortName": "Applied Digital Corporation"
+    },
+    "ARM": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Arm Holdings plc",
+      "quoteType": "EQUITY",
+      "shortName": "Arm Holdings plc"
+    },
+    "ASML": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "ASML Holding N.V.",
+      "quoteType": "EQUITY",
+      "shortName": "ASML Holding N.V. - New York Re"
+    },
+    "ASTS": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "AST SpaceMobile, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "AST SpaceMobile, Inc."
+    },
+    "ASX": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "ASE Technology Holding Co., Ltd.",
+      "quoteType": "EQUITY",
+      "shortName": "ASE Technology Holding Co., Ltd"
+    },
+    "ATS": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "ATS Corporation",
+      "quoteType": "EQUITY",
+      "shortName": "ATS Corporation"
+    },
+    "AVGO": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Broadcom Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Broadcom Inc."
+    },
+    "AXTI": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "AXT, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "AXT Inc"
+    },
+    "BABA": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Alibaba Group Holding Limited",
+      "quoteType": "EQUITY",
+      "shortName": "Alibaba Group Holding Limited"
+    },
+    "BE": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Bloom Energy Corporation",
+      "quoteType": "EQUITY",
+      "shortName": "Bloom Energy Corporation"
+    },
+    "BRUN": {
+      "currency": "USD",
+      "exchange": "NGM",
+      "longName": "Boost Run, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Boost Run Inc."
+    },
+    "BTBT": {
+      "currency": "USD",
+      "exchange": "NCM",
+      "longName": "Bit Digital, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Bit Digital, Inc."
+    },
+    "BTC": {
+      "currency": "USD",
+      "exchange": "PCX",
+      "longName": "Grayscale Bitcoin Mini Trust ETF",
+      "quoteType": "ETF",
+      "shortName": "Grayscale Bitcoin Mini Trust (B"
+    },
+    "BWET": {
+      "currency": "USD",
+      "exchange": "PCX",
+      "longName": "Breakwave Tanker Shipping ETF",
+      "quoteType": "ETF",
+      "shortName": "Breakwave Tanker Shipping ETF"
+    },
+    "CAKE": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "The Cheesecake Factory Incorporated",
+      "quoteType": "EQUITY",
+      "shortName": "The Cheesecake Factory Incorpor"
+    },
+    "CAMT": {
+      "currency": "USD",
+      "exchange": "NGM",
+      "longName": "Camtek Ltd.",
+      "quoteType": "EQUITY",
+      "shortName": "Camtek Ltd."
+    },
+    "CAPA": {
+      "currency": "USD",
+      "exchange": "BTS",
+      "longName": "Defiance AI Capacitors & MLCC ETF",
+      "quoteType": "ETF",
+      "shortName": "Defiance AI Capacitors & MLCC E"
+    },
+    "CBRS": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Cerebras Systems Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Cerebras Systems Inc."
+    },
+    "CCXI": {
+      "currency": "USD",
+      "exchange": "NGM",
+      "longName": "Churchill Capital Corp XI",
+      "quoteType": "EQUITY",
+      "shortName": "Churchill Capital Corp XI"
+    },
+    "CIEN": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Ciena Corporation",
+      "quoteType": "EQUITY",
+      "shortName": "Ciena Corporation"
+    },
+    "CIFR": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Cipher Digital Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Cipher Digital Inc."
+    },
+    "CLS": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Celestica Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Celestica, Inc."
+    },
+    "CLSK": {
+      "currency": "USD",
+      "exchange": "NCM",
+      "longName": "CleanSpark, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "CleanSpark, Inc."
+    },
+    "CMXT": null,
+    "COHR": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Coherent Corp.",
+      "quoteType": "EQUITY",
+      "shortName": "Coherent Corp."
+    },
+    "COIN": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Coinbase Global, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Coinbase Global, Inc."
+    },
+    "CORZ": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Core Scientific, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Core Scientific, Inc."
+    },
+    "CRDO": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Credo Technology Group Holding Ltd",
+      "quoteType": "EQUITY",
+      "shortName": "Credo Technology Group Holding "
+    },
+    "CRM": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Salesforce, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Salesforce, Inc."
+    },
+    "CRWD": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "CrowdStrike Holdings, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "CrowdStrike Holdings, Inc."
+    },
+    "CRWV": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "CoreWeave, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "CoreWeave, Inc."
+    },
+    "CSCO": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Cisco Systems, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Cisco Systems, Inc."
+    },
+    "CXMT": null,
+    "DELL": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Dell Technologies Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Dell Technologies Inc."
+    },
+    "DNUT": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Krispy Kreme, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Krispy Kreme, Inc."
+    },
+    "DPZ": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Domino's Pizza, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Domino's Pizza Inc"
+    },
+    "DRAM": {
+      "currency": "USD",
+      "exchange": "BTS",
+      "longName": "Roundhill Memory ETF",
+      "quoteType": "ETF",
+      "shortName": "Roundhill Memory ETF"
+    },
+    "DUOL": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Duolingo, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Duolingo, Inc."
+    },
+    "ENPH": {
+      "currency": "USD",
+      "exchange": "NGM",
+      "longName": "Enphase Energy, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Enphase Energy, Inc."
+    },
+    "EOSE": {
+      "currency": "USD",
+      "exchange": "NCM",
+      "longName": "Eos Energy Enterprises, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Eos Energy Enterprises, Inc."
+    },
+    "EQR": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Equity Residential",
+      "quoteType": "EQUITY",
+      "shortName": "Equity Residential"
+    },
+    "ESMT": null,
+    "ETN": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Eaton Corporation plc",
+      "quoteType": "EQUITY",
+      "shortName": "Eaton Corporation, PLC"
+    },
+    "EWY": {
+      "currency": "USD",
+      "exchange": "PCX",
+      "longName": "iShares MSCI South Korea ETF",
+      "quoteType": "ETF",
+      "shortName": "iShares MSCI South Korea ETF"
+    },
+    "FEAM": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "5E Advanced Materials, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "5E Advanced Materials, Inc."
+    },
+    "FLEX": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Flex Ltd.",
+      "quoteType": "EQUITY",
+      "shortName": "Flex Ltd."
+    },
+    "FLNC": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Fluence Energy, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Fluence Energy, Inc."
+    },
+    "FLY": {
+      "currency": "USD",
+      "exchange": "NGM",
+      "longName": "Firefly Aerospace Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Firefly Aerospace Inc."
+    },
+    "FN": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Fabrinet",
+      "quoteType": "EQUITY",
+      "shortName": "Fabrinet"
+    },
+    "FORM": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "FormFactor, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "FormFactor, Inc."
+    },
+    "GAP": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "The Gap, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Gap, Inc. (The)"
+    },
+    "GE": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "GE Aerospace",
+      "quoteType": "EQUITY",
+      "shortName": "GE Aerospace"
+    },
+    "GEV": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "GE Vernova Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "GE Vernova Inc."
+    },
+    "GFS": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "GLOBALFOUNDRIES Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "GlobalFoundries Inc."
+    },
+    "GLW": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Corning Incorporated",
+      "quoteType": "EQUITY",
+      "shortName": "Corning Incorporated"
+    },
+    "GLXY": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Galaxy Digital",
+      "quoteType": "EQUITY",
+      "shortName": "Galaxy Digital Inc."
+    },
+    "GM": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "General Motors Company",
+      "quoteType": "EQUITY",
+      "shortName": "General Motors Company"
+    },
+    "GNRC": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Generac Holdings Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Generac Holdlings Inc."
+    },
+    "GOOGL": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Alphabet Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Alphabet Inc."
+    },
+    "GPRO": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "GoPro, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "GoPro, Inc."
+    },
+    "HOOD": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Robinhood Markets, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Robinhood Markets, Inc."
+    },
+    "HPE": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Hewlett Packard Enterprise Company",
+      "quoteType": "EQUITY",
+      "shortName": "Hewlett Packard Enterprise Comp"
+    },
+    "HPS-A": null,
+    "HREE": null,
+    "HSAI": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Hesai Group",
+      "quoteType": "EQUITY",
+      "shortName": "Hesai Group"
+    },
+    "HUT": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Hut 8 Corp.",
+      "quoteType": "EQUITY",
+      "shortName": "Hut 8 Corp."
+    },
+    "IBM": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "International Business Machines Corporation",
+      "quoteType": "EQUITY",
+      "shortName": "International Business Machines"
+    },
+    "IESC": {
+      "currency": "USD",
+      "exchange": "NGM",
+      "longName": "IES Holdings, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "IES Holdings, Inc."
+    },
+    "IFNNY": {
+      "currency": "USD",
+      "exchange": "OQX",
+      "longName": "Infineon Technologies AG",
+      "quoteType": "EQUITY",
+      "shortName": "Infineon Technologies AG"
+    },
+    "INFQ": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Infleqtion, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Infleqtion, Inc."
+    },
+    "INHD": {
+      "currency": "USD",
+      "exchange": "NCM",
+      "longName": "Inno Holdings Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Inno Holdings Inc."
+    },
+    "INTC": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Intel Corporation",
+      "quoteType": "EQUITY",
+      "shortName": "Intel Corporation"
+    },
+    "IONQ": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "IonQ, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "IonQ, Inc."
+    },
+    "IQE": {
+      "currency": null,
+      "exchange": "NMS",
+      "longName": null,
+      "quoteType": "ECNQUOTE",
+      "shortName": null
+    },
+    "IQEF": null,
+    "IREN": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "IREN Limited",
+      "quoteType": "EQUITY",
+      "shortName": "IREN LIMITED"
+    },
+    "JBL": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Jabil Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Jabil Inc."
+    },
+    "JCI": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Johnson Controls International plc",
+      "quoteType": "EQUITY",
+      "shortName": "Johnson Controls International "
+    },
+    "JD": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "JD.com, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "JD.com, Inc."
+    },
+    "KORU": {
+      "currency": "USD",
+      "exchange": "PCX",
+      "longName": "Direxion Daily South Korea Bull 3X Shares",
+      "quoteType": "ETF",
+      "shortName": "Direxion Daily South Korea Bull"
+    },
+    "KOSPI": null,
+    "LEVI": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Levi Strauss & Co.",
+      "quoteType": "EQUITY",
+      "shortName": "Levi Strauss & Co"
+    },
+    "LFUS": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Littelfuse, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Littelfuse, Inc."
+    },
+    "LITE": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Lumentum Holdings Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Lumentum Holdings Inc."
+    },
+    "LMT": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Lockheed Martin Corporation",
+      "quoteType": "EQUITY",
+      "shortName": "Lockheed Martin Corporation"
+    },
+    "LPK": {
+      "currency": null,
+      "exchange": "NMS",
+      "longName": null,
+      "quoteType": "ECNQUOTE",
+      "shortName": null
+    },
+    "LULU": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "lululemon athletica inc.",
+      "quoteType": "EQUITY",
+      "shortName": "lululemon athletica inc."
+    },
+    "LUNR": {
+      "currency": "USD",
+      "exchange": "NGM",
+      "longName": "Intuitive Machines, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Intuitive Machines, Inc."
+    },
+    "LWLG": {
+      "currency": "USD",
+      "exchange": "NCM",
+      "longName": "Lightwave Logic, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Lightwave Logic, Inc."
+    },
+    "MELI": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "MercadoLibre, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "MercadoLibre, Inc."
+    },
+    "META": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Meta Platforms, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Meta Platforms, Inc."
+    },
+    "MOD": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Modexus Solutions, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Modexus Solutions, Inc."
+    },
+    "MP": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "MP Materials Corp.",
+      "quoteType": "EQUITY",
+      "shortName": "MP Materials Corp."
+    },
+    "MRNA": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Moderna, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Moderna, Inc."
+    },
+    "MRVL": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Marvell Technology, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Marvell Technology, Inc."
+    },
+    "MSFT": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Microsoft Corporation",
+      "quoteType": "EQUITY",
+      "shortName": "Microsoft Corporation"
+    },
+    "MSTR": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Strategy Inc",
+      "quoteType": "EQUITY",
+      "shortName": "Strategy Inc"
+    },
+    "MTRS": null,
+    "MTSI": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "MACOM Technology Solutions Holdings, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "MACOM Technology Solutions Hold"
+    },
+    "MU": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Micron Technology, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Micron Technology, Inc."
+    },
+    "MXL": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "MaxLinear, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "MaxLinear, Inc"
+    },
+    "NBIS": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": null,
+      "quoteType": "EQUITY",
+      "shortName": "Nebius Group N.V."
+    },
+    "NET": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Cloudflare, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Cloudflare, Inc."
+    },
+    "NOC": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Northrop Grumman Corporation",
+      "quoteType": "EQUITY",
+      "shortName": "Northrop Grumman Corporation"
+    },
+    "NOK": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Nokia Oyj",
+      "quoteType": "EQUITY",
+      "shortName": "Nokia Corporation Sponsored"
+    },
+    "NOW": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "ServiceNow, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "ServiceNow, Inc."
+    },
+    "NVDA": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "NVIDIA Corporation",
+      "quoteType": "EQUITY",
+      "shortName": "NVIDIA Corporation"
+    },
+    "NVT": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "nVent Electric plc",
+      "quoteType": "EQUITY",
+      "shortName": "nVent Electric plc"
+    },
+    "OKLO": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Oklo Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Oklo Inc."
+    },
+    "ON": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "ON Semiconductor Corporation",
+      "quoteType": "EQUITY",
+      "shortName": "ON Semiconductor Corporation"
+    },
+    "ONDS": {
+      "currency": "USD",
+      "exchange": "NCM",
+      "longName": "Ondas Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Ondas Inc"
+    },
+    "ORCL": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Oracle Corporation",
+      "quoteType": "EQUITY",
+      "shortName": "Oracle Corporation"
+    },
+    "OUST": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Ouster, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Ouster, Inc."
+    },
+    "P": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Everpure, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Everpure, Inc."
+    },
+    "PANW": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Palo Alto Networks, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Palo Alto Networks, Inc."
+    },
+    "PEP": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "PepsiCo, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Pepsico, Inc."
+    },
+    "PL": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Planet Labs PBC",
+      "quoteType": "EQUITY",
+      "shortName": "Planet Labs PBC"
+    },
+    "PLTR": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Palantir Technologies Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Palantir Technologies Inc."
+    },
+    "POET": {
+      "currency": "USD",
+      "exchange": "NCM",
+      "longName": "POET Technologies Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "POET Technologies Inc."
+    },
+    "POWI": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Power Integrations, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Power Integrations, Inc."
+    },
+    "PSMC": null,
+    "PYPL": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "PayPal Holdings, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "PayPal Holdings, Inc."
+    },
+    "QCOM": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "QUALCOMM Incorporated",
+      "quoteType": "EQUITY",
+      "shortName": "QUALCOMM Incorporated"
+    },
+    "QNT": {
+      "currency": "USD",
+      "exchange": "NGM",
+      "longName": "Quantinuum Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Quantinuum Inc."
+    },
+    "QQQ": {
+      "currency": "USD",
+      "exchange": "NGM",
+      "longName": "Invesco QQQ Trust",
+      "quoteType": "ETF",
+      "shortName": "Invesco QQQ Trust, Series 1"
+    },
+    "RCAT": {
+      "currency": "USD",
+      "exchange": "NCM",
+      "longName": "Red Cat Holdings, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Red Cat Holdings, Inc."
+    },
+    "RDDT": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Reddit, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Reddit, Inc."
+    },
+    "RDW": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Redwire Corporation",
+      "quoteType": "EQUITY",
+      "shortName": "Redwire Corporation"
+    },
+    "RGTI": {
+      "currency": "USD",
+      "exchange": "NCM",
+      "longName": "Rigetti Computing, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Rigetti Computing, Inc."
+    },
+    "RIOT": {
+      "currency": "USD",
+      "exchange": "NCM",
+      "longName": "Riot Platforms, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Riot Platforms, Inc."
+    },
+    "RKLB": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Rocket Lab Corporation",
+      "quoteType": "EQUITY",
+      "shortName": "Rocket Lab Corporation"
+    },
+    "RMBS": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Rambus Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Rambus, Inc."
+    },
+    "RPI": null,
+    "SHA0": null,
+    "SHAZ": {
+      "currency": "USD",
+      "exchange": "NCM",
+      "longName": "SharonAI Holdings Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "SharonAI Holdings, Inc."
+    },
+    "SHKY": null,
+    "SHOP": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Shopify Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Shopify Inc."
+    },
+    "SILEX": null,
+    "SIVE": null,
+    "SIVEF": {
+      "currency": "USD",
+      "exchange": "PNK",
+      "longName": "Sivers Semiconductors AB (publ)",
+      "quoteType": "EQUITY",
+      "shortName": "SIVERS SEMICONDUCTORS AB"
+    },
+    "SKHY": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "SK hynix Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "SK hynix Inc."
+    },
+    "SLNH": {
+      "currency": "USD",
+      "exchange": "NCM",
+      "longName": "Soluna Holdings, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Soluna Holdings, Inc."
+    },
+    "SMCI": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Super Micro Computer, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Super Micro Computer, Inc."
+    },
+    "SMTC": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Semtech Corporation",
+      "quoteType": "EQUITY",
+      "shortName": "Semtech Corporation"
+    },
+    "SNAP": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Snap Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Snap Inc."
+    },
+    "SNDK": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Sandisk Corporation",
+      "quoteType": "EQUITY",
+      "shortName": "Sandisk Corporation"
+    },
+    "SNX": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "TD SYNNEX Corporation",
+      "quoteType": "EQUITY",
+      "shortName": "TD SYNNEX Corporation"
+    },
+    "SOI": null,
+    "SOXL": {
+      "currency": "USD",
+      "exchange": "PCX",
+      "longName": "Direxion Daily Semiconductor Bull 3X Shares",
+      "quoteType": "ETF",
+      "shortName": "Direxion Daily Semiconductor Bu"
+    },
+    "SPCE": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Virgin Galactic Holdings, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Virgin Galactic Holdings, Inc."
+    },
+    "SPCX": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Space Exploration Technologies Corp.",
+      "quoteType": "EQUITY",
+      "shortName": "Space Exploration Technologies "
+    },
+    "SPY": {
+      "currency": "USD",
+      "exchange": "PCX",
+      "longName": "State Street SPDR S&P 500 ETF Trust",
+      "quoteType": "ETF",
+      "shortName": "State Street SPDR S&P 500 ETF T"
+    },
+    "STM": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "STMicroelectronics N.V.",
+      "quoteType": "EQUITY",
+      "shortName": "STMicroelectronics N.V."
+    },
+    "SUBWAY": null,
+    "TE": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "T1 Energy Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "T1 Energy Inc."
+    },
+    "TER": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Teradyne, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Teradyne, Inc."
+    },
+    "TOWA": null,
+    "TSEM": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Tower Semiconductor Ltd.",
+      "quoteType": "EQUITY",
+      "shortName": "Tower Semiconductor Ltd."
+    },
+    "TSLA": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Tesla, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Tesla, Inc."
+    },
+    "TSM": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Taiwan Semiconductor Manufacturing Company Limited",
+      "quoteType": "EQUITY",
+      "shortName": "Taiwan Semiconductor Manufactur"
+    },
+    "TWST": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Twist Bioscience Corporation",
+      "quoteType": "EQUITY",
+      "shortName": "Twist Bioscience Corporation"
+    },
+    "TXN": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Texas Instruments Incorporated",
+      "quoteType": "EQUITY",
+      "shortName": "Texas Instruments Incorporated"
+    },
+    "UBER": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Uber Technologies, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Uber Technologies, Inc."
+    },
+    "UMAC": {
+      "currency": "USD",
+      "exchange": "ASE",
+      "longName": "Unusual Machines, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Unusual Machines, Inc."
+    },
+    "UPWK": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Upwork Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Upwork Inc."
+    },
+    "USAR": {
+      "currency": "USD",
+      "exchange": "NGM",
+      "longName": "USA Rare Earth, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "USA Rare Earth, Inc."
+    },
+    "VIAV": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Viavi Solutions Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Viavi Solutions Inc."
+    },
+    "VICR": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Vicor Corporation",
+      "quoteType": "EQUITY",
+      "shortName": "Vicor Corporation"
+    },
+    "VOYG": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Voyager Technologies, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Voyager Technologies, Inc."
+    },
+    "VRT": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Vertiv Holdings Co",
+      "quoteType": "EQUITY",
+      "shortName": "Vertiv Holdings, LLC"
+    },
+    "VSCO": {
+      "currency": null,
+      "exchange": "NYQ",
+      "longName": null,
+      "quoteType": "EQUITY",
+      "shortName": null
+    },
+    "VSH": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Vishay Intertechnology, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Vishay Intertechnology, Inc."
+    },
+    "WEN": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "The Wendy's Company",
+      "quoteType": "EQUITY",
+      "shortName": "Wendy's Company (The)"
+    },
+    "WMT": {
+      "currency": "USD",
+      "exchange": "NMS",
+      "longName": "Walmart Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Walmart Inc."
+    },
+    "WOLF": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Wolfspeed, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Wolfspeed, Inc."
+    },
+    "WULF": {
+      "currency": "USD",
+      "exchange": "NCM",
+      "longName": "TeraWulf Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "TeraWulf Inc."
+    },
+    "WWR": {
+      "currency": "USD",
+      "exchange": "ASE",
+      "longName": "Westwater Resources, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Westwater Resources, Inc."
+    },
+    "WYFI": {
+      "currency": "USD",
+      "exchange": "NCM",
+      "longName": "WhiteFiber, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "WhiteFiber, Inc."
+    },
+    "XFAB": null,
+    "XPEV": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "XPeng Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "XPeng Inc."
+    },
+    "YUM": {
+      "currency": "USD",
+      "exchange": "NYQ",
+      "longName": "Yum! Brands, Inc.",
+      "quoteType": "EQUITY",
+      "shortName": "Yum! Brands, Inc."
+    }
+  }
+}

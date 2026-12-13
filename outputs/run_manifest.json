@@ -1,0 +1,475 @@
+{
+  "inputs_sha256": {
+    "prices_manifest": "cc6dafe79889dd2d14515cc74119e5105ed11fdb35804df67803438ce52eac83",
+    "prices_us_kawz_manifest": "faf25f6557fff0c0d2854c2ff1b91a5cd1f2f27e6816a4f342b29a2ba811f187",
+    "draft": "11252fcbe318b2fdb11b4b75e5f94b58875c70f2511e73b1c4e6569625027462",
+    "decisions": "1cb7b3b3e5aac5e1e0a3a3916e8d8e08b22ac2e876e37a64e5dc4b591f8d1a01",
+    "meta": "6e6254dc1c59eddf6131d04ea86c755d3eebdde5cd2fca32d6b194a994d55760",
+    "raw_manifest": "225888057ad0c00be289855ccf6a23402dd68be82206dc9ece6ca5c87f0c1ad7",
+    "kawz_draft": "460927deebe23466269c096259d44f1653a52a553e910410e74cdb7125ce7a25",
+    "kawz_decisions": "2b393052be8d972c85a78bb7f941057c50ce5533262d5050edc779e5af6699d0",
+    "kawz_meta": "7b33d9bb52e034bdc844758a8a757a657b344745f4a9b96dff0000ad4d45cafa",
+    "kawz_raw_manifest": "7fbd74c438b1115eb71b07475c5a8877c43aeb86f040eae7df73d6f35f24f386"
+  },
+  "outputs_sha256": {
+    "tables/compare_sources.csv": "f2a0dbb102a5f59bdc2f31f12e90f71185208f1c9084299aac71514a1ea7fb7c",
+    "tables/kawz/abnormal_volume_tests.csv": "dacc601eeb3b744be9aacc44a514b5b8b03cba2c0c7f3ec12f90efb45db7daa5",
+    "tables/kawz/caar_by_day.csv": "34ef5514cbbaca6686f143960f5d47c104f4f2267a3e25e64e2e75625219e982",
+    "tables/kawz/car_tests.csv": "cd2822f4e349e8c4afb722f03e85e813489d6d3b7bb51a5e68a0a40d20bc8bab",
+    "tables/kawz/events/mention_only.csv": "d8f2dc19798b50cb7c4bffa1dac3d2ad6225cbc73b1e5b16a6bdba13eba7c6d1",
+    "tables/kawz/events/robust_every_thesis_day_positive.csv": "1e07ea9596fdc5df379981ed4b9bcf4af216dd4539ce34a2fa9a3d3f8cef3f2a",
+    "tables/kawz/events/robust_strict_fresh_positive.csv": "9bc62e81a3b76a8d03e90965ae1286d254b203b5d6026c2fe2c4a775116882e0",
+    "tables/kawz/events/thesis_all.csv": "e25536bcbe3505bd84c05382ee34fa99e837dce30aaff22c27455058ef367049",
+    "tables/kawz/events/thesis_mixed.csv": "4b420d7d5782172a557108dfeb16e503e6327a3151dc1ce10316421051309557",
+    "tables/kawz/events/thesis_negative.csv": "29dc1384ad9cd7e2418660861998772bf9a129cbd944eb2bad546213c248cca1",
+    "tables/kawz/events/thesis_positive.csv": "2a2bd3e9d0682dcb1198cd6099fc16b82097d4143a4663fb20011a5b48608370",
+    "tables/kawz/events/thesis_positive_high_conf.csv": "41ec23f3d24825915ff9d1155a9d52e55b5c4573909b39e550172eedb1d8e8e4",
+    "tables/serenity/abnormal_volume_tests.csv": "85a26d8ead1c86d986d54aac5dc58a8631bc19da754cc7b55a3293724338a2d2",
+    "tables/serenity/caar_by_day.csv": "415aedebe5a60af54514d5a4fa05c5800a1ae2257e22e6debc779aa8b69455bb",
+    "tables/serenity/car_tests.csv": "81bf96908eb2aa0b4fbf63fed6d71d56f33df682f5bfde311bd5a0d45f8bbdbf",
+    "tables/serenity/events/mention_only.csv": "7a44d9d52c621c54bd8d58297a9a2a92c15d6f10e04c183843bd8702955e1686",
+    "tables/serenity/events/robust_every_thesis_day_positive.csv": "50be5c5ccc0e4126e0b2efc4f2aac0d50f12bc2cd97b494d0c46180e790d8a6e",
+    "tables/serenity/events/robust_strict_fresh_positive.csv": "d4d1331e80e468dfed299877ebfc5df0a544f44d4796c0832c5093fb6dd778fb",
+    "tables/serenity/events/thesis_all.csv": "81a373c8b0c531b06d2b14c4c86fa0b5bdba7735c84cb07cbe5e744e84e9fc3c",
+    "tables/serenity/events/thesis_mixed.csv": "f10465ba59d6047dc253511c3fb26c68a8f32a768566326fcae3168bf5382a63",
+    "tables/serenity/events/thesis_negative.csv": "e333885103c2a16ee7975afad4e65b263ecb01011ffdecdae88ea7e28c271250",
+    "tables/serenity/events/thesis_positive.csv": "d03cf7dd3552585c11b23c26f847f6e9454a2e0b28812b0fe0d453d42c1e5b91",
+    "tables/serenity/events/thesis_positive_high_conf.csv": "44795b2ef95cee2b8b39ce17dccd349c9df71bb2d78ef4b9cf29db67043dda60",
+    "tables/strategy/selection.csv": "9c3f35c5b640a9fc4b95fac7ded15b93a9f0b03a414b7ef0f31c93dbb14306f1",
+    "tables/strategy/summary.csv": "2e7cfd44ddc67c84fc60567e7207513041ddcbf3cbda14c28bf7809da1132bc8",
+    "tables/strategy/trades.csv": "4613ce97690b696105fa89ec664c8ccaa68622d2b2644381d27e286bfc6f30ab"
+  },
+  "counts": {
+    "serenity": {
+      "market": "US",
+      "posts_author": 974,
+      "posts_excluded": {
+        "other_author": 248
+      },
+      "label_rows": 2621,
+      "mapping_status": {
+        "etf": 28,
+        "listed_per_yahoo": 59,
+        "no_security": 151,
+        "non_us": 790,
+        "otc": 3,
+        "review_name_mismatch": 1,
+        "us": 1546,
+        "us_line_of_foreign": 43
+      },
+      "us_mentions": 1648,
+      "events": 106,
+      "event_exclusions": {
+        "same_event_day": 10,
+        "repeat_within_gap": 327
+      },
+      "groups": {
+        "thesis_all__sp500": {
+          "events": 106,
+          "included": 95,
+          "excluded": {
+            "short_estimation": 8,
+            "window_beyond_data": 3
+          }
+        },
+        "thesis_positive__sp500": {
+          "events": 91,
+          "included": 82,
+          "excluded": {
+            "short_estimation": 6,
+            "window_beyond_data": 3
+          }
+        },
+        "thesis_negative__sp500": {
+          "events": 10,
+          "included": 8,
+          "excluded": {
+            "short_estimation": 2
+          }
+        },
+        "thesis_mixed__sp500": {
+          "events": 4,
+          "included": 4,
+          "excluded": {}
+        },
+        "thesis_positive_high_conf__sp500": {
+          "events": 20,
+          "included": 17,
+          "excluded": {
+            "short_estimation": 3
+          }
+        },
+        "robust_strict_fresh_positive__sp500": {
+          "events": 35,
+          "included": 33,
+          "excluded": {
+            "short_estimation": 2
+          }
+        },
+        "robust_every_thesis_day_positive__sp500": {
+          "events": 321,
+          "included": 275,
+          "excluded": {
+            "short_estimation": 22,
+            "window_beyond_data": 24
+          }
+        },
+        "mention_only__sp500": {
+          "events": 228,
+          "included": 192,
+          "excluded": {
+            "missing_window": 1,
+            "short_estimation": 11,
+            "window_beyond_data": 24
+          }
+        },
+        "thesis_all__qqq": {
+          "events": 106,
+          "included": 95,
+          "excluded": {
+            "short_estimation": 8,
+            "window_beyond_data": 3
+          }
+        },
+        "thesis_positive__qqq": {
+          "events": 91,
+          "included": 82,
+          "excluded": {
+            "short_estimation": 6,
+            "window_beyond_data": 3
+          }
+        }
+      }
+    },
+    "kawz": {
+      "market": "US",
+      "posts_author": 1051,
+      "posts_excluded": {
+        "outside_window": 68,
+        "retweet_of_other": 63,
+        "duplicate": 65
+      },
+      "label_rows": 1694,
+      "mapping_status": {
+        "etf": 28,
+        "listed_per_yahoo": 1,
+        "no_security": 654,
+        "non_us": 172,
+        "otc": 2,
+        "review_name_mismatch": 1,
+        "us": 824,
+        "us_line_of_foreign": 12
+      },
+      "us_mentions": 837,
+      "events": 111,
+      "event_exclusions": {
+        "same_event_day": 23,
+        "repeat_within_gap": 137
+      },
+      "groups": {
+        "thesis_all__sp500": {
+          "events": 111,
+          "included": 102,
+          "excluded": {
+            "short_estimation": 6,
+            "window_beyond_data": 3
+          }
+        },
+        "thesis_positive__sp500": {
+          "events": 102,
+          "included": 94,
+          "excluded": {
+            "short_estimation": 6,
+            "window_beyond_data": 2
+          }
+        },
+        "thesis_negative__sp500": {
+          "events": 7,
+          "included": 6,
+          "excluded": {
+            "window_beyond_data": 1
+          }
+        },
+        "thesis_mixed__sp500": {
+          "events": 2,
+          "included": 2,
+          "excluded": {}
+        },
+        "thesis_positive_high_conf__sp500": {
+          "events": 22,
+          "included": 21,
+          "excluded": {
+            "short_estimation": 1
+          }
+        },
+        "robust_strict_fresh_positive__sp500": {
+          "events": 50,
+          "included": 46,
+          "excluded": {
+            "short_estimation": 2,
+            "window_beyond_data": 2
+          }
+        },
+        "robust_every_thesis_day_positive__sp500": {
+          "events": 207,
+          "included": 194,
+          "excluded": {
+            "short_estimation": 7,
+            "window_beyond_data": 6
+          }
+        },
+        "mention_only__sp500": {
+          "events": 201,
+          "included": 188,
+          "excluded": {
+            "short_estimation": 6,
+            "no_price_file": 1,
+            "window_beyond_data": 6
+          }
+        },
+        "thesis_all__qqq": {
+          "events": 111,
+          "included": 102,
+          "excluded": {
+            "short_estimation": 6,
+            "window_beyond_data": 3
+          }
+        },
+        "thesis_positive__qqq": {
+          "events": 102,
+          "included": 94,
+          "excluded": {
+            "short_estimation": 6,
+            "window_beyond_data": 2
+          }
+        }
+      }
+    }
+  },
+  "strategy": {
+    "serenity": {
+      "signals": 82,
+      "skipped": {},
+      "chosen_rule": "R2_h5_av0"
+    },
+    "kawz": {
+      "signals": 94,
+      "skipped": {},
+      "chosen_rule": "R3_h5_ar0.02"
+    }
+  },
+  "parameters": {
+    "window": {
+      "est_start": -120,
+      "est_end": -21,
+      "win_start": -5,
+      "win_end": 10,
+      "min_est": 60
+    },
+    "gap_days": 15,
+    "car_windows": [
+      [
+        -5,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        -1,
+        1
+      ]
+    ],
+    "markets": {
+      "sp500": "^GSPC",
+      "qqq": "QQQ"
+    },
+    "markets_kr": {
+      "krx": {
+        ".KQ": "^KQ11",
+        ".KS": "^KS11"
+      }
+    },
+    "kr_skipped": {
+      "leesemusa": "no frozen KR prices yet",
+      "leeseungjo": "no frozen KR prices yet"
+    },
+    "strategy": {
+      "rules": [
+        {
+          "name": "R1",
+          "hold": 1,
+          "threshold": null,
+          "direction": 1,
+          "key": "R1_h1"
+        },
+        {
+          "name": "R1",
+          "hold": 5,
+          "threshold": null,
+          "direction": 1,
+          "key": "R1_h5"
+        },
+        {
+          "name": "R1",
+          "hold": 10,
+          "threshold": null,
+          "direction": 1,
+          "key": "R1_h10"
+        },
+        {
+          "name": "R2",
+          "hold": 1,
+          "threshold": 0.0,
+          "direction": 1,
+          "key": "R2_h1_av0"
+        },
+        {
+          "name": "R2",
+          "hold": 1,
+          "threshold": 0.25,
+          "direction": 1,
+          "key": "R2_h1_av0.25"
+        },
+        {
+          "name": "R2",
+          "hold": 1,
+          "threshold": 0.5,
+          "direction": 1,
+          "key": "R2_h1_av0.5"
+        },
+        {
+          "name": "R2",
+          "hold": 1,
+          "threshold": 1.0,
+          "direction": 1,
+          "key": "R2_h1_av1"
+        },
+        {
+          "name": "R2",
+          "hold": 5,
+          "threshold": 0.0,
+          "direction": 1,
+          "key": "R2_h5_av0"
+        },
+        {
+          "name": "R2",
+          "hold": 5,
+          "threshold": 0.25,
+          "direction": 1,
+          "key": "R2_h5_av0.25"
+        },
+        {
+          "name": "R2",
+          "hold": 5,
+          "threshold": 0.5,
+          "direction": 1,
+          "key": "R2_h5_av0.5"
+        },
+        {
+          "name": "R2",
+          "hold": 5,
+          "threshold": 1.0,
+          "direction": 1,
+          "key": "R2_h5_av1"
+        },
+        {
+          "name": "R2",
+          "hold": 10,
+          "threshold": 0.0,
+          "direction": 1,
+          "key": "R2_h10_av0"
+        },
+        {
+          "name": "R2",
+          "hold": 10,
+          "threshold": 0.25,
+          "direction": 1,
+          "key": "R2_h10_av0.25"
+        },
+        {
+          "name": "R2",
+          "hold": 10,
+          "threshold": 0.5,
+          "direction": 1,
+          "key": "R2_h10_av0.5"
+        },
+        {
+          "name": "R2",
+          "hold": 10,
+          "threshold": 1.0,
+          "direction": 1,
+          "key": "R2_h10_av1"
+        },
+        {
+          "name": "R3",
+          "hold": 5,
+          "threshold": 0.02,
+          "direction": -1,
+          "key": "R3_h5_ar0.02"
+        },
+        {
+          "name": "R3",
+          "hold": 5,
+          "threshold": 0.05,
+          "direction": -1,
+          "key": "R3_h5_ar0.05"
+        },
+        {
+          "name": "R3",
+          "hold": 5,
+          "threshold": 0.1,
+          "direction": -1,
+          "key": "R3_h5_ar0.1"
+        }
+      ],
+      "periods": {
+        "train": [
+          "2026-06-04",
+          "2026-09-30"
+        ],
+        "test": [
+          "2026-10-01",
+          null
+        ]
+      },
+      "costs_bp": {
+        "buy_bp": 10.0,
+        "sell_bp": 10.0
+      },
+      "costs_bp_kr": {
+        "buy_bp": 0.0,
+        "sell_bp": 25.0
+      },
+      "min_train_trades": 20,
+      "placebo": {
+        "draws": 1000,
+        "seed": 20261210,
+        "exclude_days_around_thesis_posts": [
+          -5,
+          10
+        ]
+      },
+      "note": "가상 시뮬레이션, 투자 권유 아님"
+    }
+  },
+  "environment": {
+    "python": "3.13.6",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  }
+}

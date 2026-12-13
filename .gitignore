@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+data/raw/dataguide/
+data/prices/kr_dg/
+data/flows/kr_dg/
