@@ -26,6 +26,17 @@ import pandas as pd
 from study.collect.krx import load_krx
 from study.events import KR, US, Event, Market, Mention, build_events, event_day, market_index
 from study.eventstudy import EventWindow, aggregate, analyze_event
+from study.extensions import (
+    CRED_SEED,
+    MATCH_GROUP,
+    ResultCache,
+    credibility,
+    matched_control,
+    posting_time_tests,
+    sample_positions,
+    video_views,
+    views_tables,
+)
 from study.flows import flow_tables
 from study.labels import KR_CHANNELS, final_labels, is_kr, label_files, load_decisions
 from study.labels import SOURCES as ALL_SOURCES
@@ -310,8 +321,17 @@ def analyze_source(data: Path, source: str, md: MarketData, tables: Path) -> dic
         if t0 is not None:
             thesis_pos.setdefault(m.symbol, []).append(days_pos[t0])
 
+    # Every mention (any role) of the source: matched controls must not be named around t0
+    mention_pos: dict[str, list[int]] = {}
+    for m in mentions:
+        t0 = event_day(m.posted_at_utc, day_list, mk)
+        if t0 is not None:
+            mention_pos.setdefault(m.symbol, []).append(days_pos[t0])
+
     return {
         "inputs": {k: _sha(p) for k, p in files.items()},
+        "group_events": groups,
+        "mention_pos": mention_pos,
         "car": car,
         "caar": caar,
         "groups": list(groups),
@@ -434,6 +454,34 @@ def _strategy_tables(strat_trades: list, strat_summary: list, strat_info: dict, 
     _write_csv(pd.concat(sel, ignore_index=True), st / "selection.csv", index=False)
 
 
+def _result_cache(md: MarketData) -> ResultCache:
+    model = md.models[md.main_model]
+    return ResultCache(md.ret, md.vol, lambda s: _index_of(model, s), WINDOW)
+
+
+def extension_tables(
+    data: Path, source: str, r: dict, md: MarketData, cache: ResultCache, tables: Path
+) -> None:
+    """Follow-up analyses (2026-12-13, `extensions.py`): new tables only."""
+    groups, days_pos = r["group_events"], md.days_pos
+    positions = sample_positions(md.day_list, WINDOW)
+    seed = [CRED_SEED, *source.encode()]
+    cred = credibility(groups, cache, days_pos, positions, r["thesis_pos"], seed)
+    _write_csv(cred, tables / "credibility.csv", index=False)
+    index_syms = set(KR_INDEXES) | set(MARKETS.values())
+    universe = sorted(s for s in md.ret if s not in index_syms)
+    tests, ev = matched_control(groups[MATCH_GROUP], cache, days_pos, universe, r["mention_pos"])
+    _write_csv(tests, tables / "matched_control_tests.csv", index=False)
+    _write_csv(ev, tables / "events" / "matched_control.csv", index=False)
+    pt = posting_time_tests(groups[MATCH_GROUP], cache, days_pos, md.market)
+    _write_csv(pt, tables / "posting_time_tests.csv", index=False)
+    if is_kr(source):
+        views = video_views(data / "raw" / "youtube" / KR_CHANNELS[source])
+        vt, vr = views_tables(groups[MATCH_GROUP], cache, days_pos, views)
+        _write_csv(vt, tables / "views_tests.csv", index=False)
+        _write_csv(vr, tables / "views_regression.csv", index=False)
+
+
 def kr_sources_ready(data: Path) -> tuple[list[str], dict[str, str]]:
     """Korean sources with frozen labels; the others are reported as skipped, not run."""
     ready, skipped = [], {}
@@ -467,8 +515,12 @@ def run(data: Path, out: Path) -> dict:
     results: dict[str, dict] = {}
     strat_info: dict[str, dict] = {}
 
+    caches: dict[str, ResultCache] = {}
+
     def one_source(source: str, md: MarketData, trades_l: list, summary_l: list) -> None:
         r = analyze_source(data, source, md, tables / source)
+        cache = caches.setdefault(md.market.name, _result_cache(md))
+        extension_tables(data, source, r, md, cache, tables / source)
         prefix = "" if source == "serenity" else f"{source}_"  # Serenity keys kept as before
         inputs.update({f"{prefix}{k}": h for k, h in r["inputs"].items()})
         figures(r["caar"], out / "figures" / source, md.main_model)

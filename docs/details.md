@@ -23,9 +23,9 @@ uv run python -m study verify   # 입력 파일과 결과 표의 해시를 제�
 `verify`는 두 가지 중 하나를 출력합니다.
 
 - 연구 저장소(비공개, 모든 자료 있음): `OK: all inputs and 58 output tables match the submitted hashes`
-- **공개 저장소(DataGuide 자료 없음)**: `OK: all checked inputs and 26 output tables match the submitted hashes. Korean part not run: DataGuide prices are not in this repository (README), 32 Korean tables not checked`
+- **공개 저장소(DataGuide 자료 없음)**: `OK: all checked inputs and 34 output tables match the submitted hashes. Korean part not run: DataGuide prices are not in this repository (README), 44 Korean tables not checked`
 
-둘 다 검사한 표가 제출본과 똑같다는 뜻입니다. 공개 저장소에서는 미국 결과 26개 표만 검사하고, 한국 결과 32개 표는 검사하지 않았다고 따로 밝힙니다. 한국 자료가 없는 이유가 아니면(예: 미국 표 하나가 다름, 가격은 있는데 한국 표가 빠짐) `MISMATCH`로 멈춥니다 (`src/study/verify.py`).
+둘 다 검사한 표가 제출본과 똑같다는 뜻입니다. 공개 저장소에서는 미국 결과 34개 표만 검사하고, 한국 결과 44개 표는 검사하지 않았다고 따로 밝힙니다. 한국 자료가 없는 이유가 아니면(예: 미국 표 하나가 다름, 가격은 있는데 한국 표가 빠짐) `MISMATCH`로 멈춥니다 (`src/study/verify.py`).
 
 ## 공개 저장소와 연구 저장소의 차이
 
@@ -33,7 +33,7 @@ uv run python -m study verify   # 입력 파일과 결과 표의 해시를 제�
 
 | 빠진 것 | 이유 | 영향 | 재현하려면 |
 |---|---|---|---|
-| 한국 가격·투자자별 순매수 (`data/prices/kr_dg/`, `data/flows/kr_dg/`, 원본 엑셀 `data/raw/dataguide/`) | FnGuide DataGuide는 학교 계정으로 받은 유료 라이선스 자료라 다시 배포할 수 없다 | `run`이 한국 두 채널을 건너뛴다 (`run_manifest.json`의 `kr_skipped`). 한국 표 32개를 만들지 않고 `verify`는 검사 안 함으로 표시한다 | DataGuide 6에서 같은 항목·기간을 받아 `data/raw/dataguide/`에 두고 `python -m study collect dataguide` → `run` → `verify`. 받는 항목: 수정주가(종가)·수정시가·거래량·거래대금·시가총액·개인·외국인·기관계 순매수대금·원 종가, KOSPI·KOSDAQ 지수, 2025-10-01 ~ 2026-12-08, 종목 579개. 파일 해시가 `data/expected_hashes.json`의 `prices_kr_dg_manifest`·`flows_kr_dg_manifest`와 같아야 결과도 같다 |
+| 한국 가격·투자자별 순매수 (`data/prices/kr_dg/`, `data/flows/kr_dg/`, 원본 엑셀 `data/raw/dataguide/`) | FnGuide DataGuide는 학교 계정으로 받은 유료 라이선스 자료라 다시 배포할 수 없다 | `run`이 한국 두 채널을 건너뛴다 (`run_manifest.json`의 `kr_skipped`). 한국 표 44개를 만들지 않고 `verify`는 검사 안 함으로 표시한다 | DataGuide 6에서 같은 항목·기간을 받아 `data/raw/dataguide/`에 두고 `python -m study collect dataguide` → `run` → `verify`. 받는 항목: 수정주가(종가)·수정시가·거래량·거래대금·시가총액·개인·외국인·기관계 순매수대금·원 종가, KOSPI·KOSDAQ 지수, 2025-10-01 ~ 2026-12-08, 종목 579개. 파일 해시가 `data/expected_hashes.json`의 `prices_kr_dg_manifest`·`flows_kr_dg_manifest`와 같아야 결과도 같다 |
 | 유튜브 자막 원문 (`data/raw/youtube/<채널>/panel/`, `transcripts/`, `asr/`) | 유튜브 공식 API가 아닌 방법으로 모은 자동 자막이라 연구용으로만 쓰고 공개하지 않는다 | 한국 분석은 위 이유로 어차피 실행되지 않는다. 분류 결과(`data/manual/<채널>/`)와 영상 정보는 들어 있다 | 연구 저장소 열람 요청 |
 | 출처별 신뢰도 (방향 일치율) | 계산이 이 코드가 아니라 웹 트래커(`tracker.markovgames.com`) 쪽에 있다 | 발표의 신뢰도 숫자는 이 코드로 재현되지 않는다 | 웹 사이트 연구 → 결과 화면 |
 | 웹 트래커 코드, 주간 보고서 원본 | 과제와 무관한 제품 코드·자료다 | 없음 | 해당 없음 |
