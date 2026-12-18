@@ -1,4 +1,4 @@
-# 인플루언서가 종목을 말하면, 가격은 움직일까?
+# 인플루언서가 종목을 말하면 주가는 움직일까
 
 **미국 X 계정 2곳과 한국 유튜브 채널 2곳의 발언을 같은 규칙의 이벤트 스터디로 비교한 기말 팀 프로젝트의 재현 코드입니다.**
 
@@ -6,7 +6,8 @@
 
 | 바로 보기 | |
 |---|---|
-| 발표 자료 (PDF, 13쪽) | [`slides/presentation.pdf`](slides/presentation.pdf) |
+| 발표 자료 (PDF, 14쪽) | [`slides/presentation.pdf`](slides/presentation.pdf) |
+| 발표 자료 (PowerPoint, 발표자 노트 포함) | [`slides/presentation.pptx`](slides/presentation.pptx) |
 | 결과를 보는 웹사이트 (읽기 전용) | https://tracker.markovgames.com → 연구 → 개요 · 결과 · 결론 |
 | 다시 만든 결과 표 | [`outputs/tables/`](outputs/tables/) (미국 두 계정) |
 | 방법과 데이터 흐름 자세히 | [`docs/details.md`](docs/details.md) |
@@ -134,7 +135,7 @@ data/prices/      미국 가격 (Yahoo Finance)
 data/expected_hashes.json   제출본 입력·결과 해시
 outputs/          python -m study run 결과 (미국 두 계정)
 docs/             설계, 분류 기준(codebook), 경과, 미국·한국 결과 정리
-slides/           발표 자료
+slides/           발표 자료 (PDF, PowerPoint)
 ```
 
 ## 7. 한계
